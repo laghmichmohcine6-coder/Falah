@@ -1,0 +1,126 @@
+{
+  "purpose": "Artifact-bound observations, not approvals",
+  "sources": [
+    {
+      "sourceId": "tanzil-quran",
+      "artifactSha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+      "upstreamFiles": [
+        {
+          "file": "quran-data.xml",
+          "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+          "byteLength": 77234
+        }
+      ],
+      "officialTerms": "https://tanzil.net/docs/Text_License",
+      "uses": {
+        "localStorage": {
+          "status": "CONDITIONAL_PUBLISHED_TERMS_OBSERVED",
+          "approvedBy": null,
+          "note": "Verbatim use with complete source/publisher/version/notice obligations. Artifact-bound legal acceptance is pending."
+        },
+        "verbatimDisplay": {
+          "status": "CONDITIONAL_PUBLISHED_TERMS_OBSERVED",
+          "approvedBy": null,
+          "note": "Verbatim use with complete source/publisher/version/notice obligations. Artifact-bound legal acceptance is pending."
+        },
+        "redistribution": {
+          "status": "CONDITIONAL_PUBLISHED_TERMS_OBSERVED",
+          "approvedBy": null,
+          "note": "Verbatim use with complete source/publisher/version/notice obligations. Artifact-bound legal acceptance is pending."
+        },
+        "searchIndexing": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "retrieval": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "generativeAI": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "externalModelProcessing": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "modelTraining": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        }
+      },
+      "legalDecision": "PENDING",
+      "scholarlyDecision": "PENDING",
+      "publication": "BLOCKED",
+      "retrieval": "BLOCKED"
+    },
+    {
+      "sourceId": "quranenc-translations",
+      "artifactSha256": "b8900686b73f338f1b564bd52f5b592aba47a3797377e2d7da676fdd2d3abdc6",
+      "upstreamFiles": [
+        {
+          "file": "english_rwwad.sqlite",
+          "sha256": "9ec339776c3a2bdab7dbd922d99ffd14a9e0699d62fca98741207ae73916524a",
+          "byteLength": 1277952
+        },
+        {
+          "file": "quranenc-en-list.json",
+          "sha256": "7ac57322e76abe106c4d30dee5462f9ae798998fda4b6fc9e00dde7bfe45d145",
+          "byteLength": 2552
+        }
+      ],
+      "officialTerms": "https://quranenc.com/en/pdf",
+      "uses": {
+        "localStorage": {
+          "status": "CONDITIONAL_PUBLISHED_TERMS_OBSERVED",
+          "approvedBy": null,
+          "note": "Verbatim use with complete source/publisher/version/notice obligations. Artifact-bound legal acceptance is pending."
+        },
+        "verbatimDisplay": {
+          "status": "CONDITIONAL_PUBLISHED_TERMS_OBSERVED",
+          "approvedBy": null,
+          "note": "Verbatim use with complete source/publisher/version/notice obligations. Artifact-bound legal acceptance is pending."
+        },
+        "redistribution": {
+          "status": "CONDITIONAL_PUBLISHED_TERMS_OBSERVED",
+          "approvedBy": null,
+          "note": "Verbatim use with complete source/publisher/version/notice obligations. Artifact-bound legal acceptance is pending."
+        },
+        "searchIndexing": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "retrieval": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "generativeAI": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "externalModelProcessing": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        },
+        "modelTraining": {
+          "status": "UNVERIFIED",
+          "approvedBy": null,
+          "note": "No explicit scoped permission/decision established. Fail closed."
+        }
+      },
+      "legalDecision": "PENDING",
+      "scholarlyDecision": "PENDING",
+      "publication": "BLOCKED",
+      "retrieval": "BLOCKED"
+    }
+  ]
+}

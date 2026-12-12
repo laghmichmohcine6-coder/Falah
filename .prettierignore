@@ -1,0 +1,11 @@
+node_modules
+dist
+coverage
+package-lock.json
+test-results
+.local
+knowledge/datasets/
+knowledge/exports/
+knowledge/registry/notices/
+knowledge/manifests/
+knowledge/reports/

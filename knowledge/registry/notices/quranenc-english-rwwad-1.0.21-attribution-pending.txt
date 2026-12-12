@@ -1,0 +1,5 @@
+FALAH acquisition evidence — NOT an original publisher copyright notice or legal approval
+Team of the Rowwad Translation Center; QuranEnc.com; english_rwwad version 1.0.21. Retain all source/edition information and footnotes; publisher identity requires confirmation.
+Official terms: https://quranenc.com/en/pdf
+Unchanged content; publisher and source attribution; visible version; retained document information; report corrections; follow current source editions; suitable presentation.
+Original files and source metadata are retained byte-for-byte. No embedded publisher, print edition, version or copyright table exists in the supplied SQLite. Do not infer unrestricted AI, retrieval, external-model or training permission.

@@ -1,0 +1,590 @@
+{
+  "purpose": "read-only technical verification; no import or eligibility approval",
+  "files": [
+    {
+      "declaredLanguage": "ar",
+      "officialLinkedAcquisitionUrl": "https://hadeethenc.com/en/browse/download/ar/sqlite",
+      "archive": {
+        "filename": "ar.sqlite.zip",
+        "byteLength": 4289165,
+        "sha256": "1d5a2b5e89c07903550883af37a29f720e291eb8ca1ab28121bb0e7437fb6c70",
+        "sourceIdentity": "NOT VERIFIED",
+        "datasetVersion": null,
+        "publisher": null,
+        "hadithCount": null,
+        "adapterVerified": false,
+        "imported": false,
+        "publicEligible": false,
+        "aiEligible": false,
+        "format": "ZIP",
+        "entry": {
+          "filename": "ar.sqlite",
+          "byteLength": 21651456,
+          "sha256": "0eaec8283524c4d2bf9fb8cf1d0c0a77c753d472ac962cb51413a2c3cd8da70a",
+          "compressedSize": 4289049,
+          "crc32": "8bb56bae"
+        },
+        "extractedToDisk": false
+      },
+      "database": {
+        "filename": "ar.sqlite",
+        "byteLength": 21651456,
+        "sha256": "0eaec8283524c4d2bf9fb8cf1d0c0a77c753d472ac962cb51413a2c3cd8da70a",
+        "sourceIdentity": "NOT VERIFIED",
+        "datasetVersion": null,
+        "publisher": null,
+        "hadithCount": null,
+        "adapterVerified": false,
+        "imported": false,
+        "publicEligible": false,
+        "aiEligible": false,
+        "format": "SQLite",
+        "readOnly": true,
+        "trustedSchema": false,
+        "extensionLoading": false,
+        "tables": [
+          {
+            "name": "categories",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "pk": 1
+              },
+              {
+                "cid": 1,
+                "name": "title",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 2,
+                "name": "num",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 3,
+                "name": "parent_id",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              }
+            ]
+          },
+          {
+            "name": "category_hadeeth",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "pk": 1
+              },
+              {
+                "cid": 1,
+                "name": "category_id",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 2,
+                "name": "hadeeth_id",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              }
+            ]
+          },
+          {
+            "name": "hadeeths",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 1,
+                "name": "title",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 2,
+                "name": "title_clean",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 3,
+                "name": "hadeeth",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 4,
+                "name": "hadeeth_clean",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 5,
+                "name": "explanation",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 6,
+                "name": "explanation_clean",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 7,
+                "name": "hints",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 8,
+                "name": "words_meanings",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 9,
+                "name": "grade",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 10,
+                "name": "attribution",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 11,
+                "name": "reference",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 12,
+                "name": "tarteeb",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 13,
+                "name": "version",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 14,
+                "name": "current",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              }
+            ]
+          },
+          {
+            "name": "sqlite_sequence",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "name",
+                "type": "",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 1,
+                "name": "seq",
+                "type": "",
+                "notnull": 0,
+                "pk": 0
+              }
+            ]
+          }
+        ],
+        "schemaObjects": [
+          {
+            "type": "index",
+            "name": "current",
+            "definitionSha256": "31473310fefd0499a78c13cb63da374c4623cde73684ef32c4d755accdabba65"
+          },
+          {
+            "type": "index",
+            "name": "id",
+            "definitionSha256": "f8d7a79557c37c6efe1f3cd4dd6010c4b3a68e186f1636b152aa13e3026ffe28"
+          },
+          {
+            "type": "index",
+            "name": "tarteeb",
+            "definitionSha256": "b4dc57c43370ba9b0944d92019a46bf025eeaf1ceaedce7d890f4f7fe9455b49"
+          },
+          {
+            "type": "index",
+            "name": "version",
+            "definitionSha256": "6278b3d289c8bb7a8e941ac8d1297aa1bf3d1664b0e022d5e7f5ab67285cf13f"
+          },
+          {
+            "type": "table",
+            "name": "categories",
+            "definitionSha256": "67d1e46d764f776c18b1017f93e4211e8fd736bd40d68cd643099827774a9eac"
+          },
+          {
+            "type": "table",
+            "name": "category_hadeeth",
+            "definitionSha256": "22a530f2267fba607cccace06655f94b725e8fa31417df79c0c4742065a1e660"
+          },
+          {
+            "type": "table",
+            "name": "hadeeths",
+            "definitionSha256": "206453f762d76e39740e8d410c6a4560fd84c66a2c05ec23f53d105bab7d599b"
+          },
+          {
+            "type": "table",
+            "name": "sqlite_sequence",
+            "definitionSha256": "4cb1eaf14467f226196148cb5688569660cb290d414bae4c1c450b149b62befd"
+          }
+        ],
+        "integrity": "ok",
+        "encoding": "UTF-8",
+        "foreignKeyCheck": "SCHEMA_PARENT_KEY_NOT_UNIQUE",
+        "foreignKeyErrors": null
+      },
+      "archiveDatabaseBytesMatch": true,
+      "notices": [],
+      "metadata": []
+    },
+    {
+      "declaredLanguage": "en",
+      "officialLinkedAcquisitionUrl": "https://hadeethenc.com/en/browse/download/en/sqlite",
+      "archive": {
+        "filename": "en.sqlite.zip",
+        "byteLength": 2011447,
+        "sha256": "d428fb67eabbce2fd9ad2dbe8f45d55241ba26441aa06d3d716220ca30bb0a2b",
+        "sourceIdentity": "NOT VERIFIED",
+        "datasetVersion": null,
+        "publisher": null,
+        "hadithCount": null,
+        "adapterVerified": false,
+        "imported": false,
+        "publicEligible": false,
+        "aiEligible": false,
+        "format": "ZIP",
+        "entry": {
+          "filename": "en.sqlite",
+          "byteLength": 8003584,
+          "sha256": "20e794ba8a0549dee3e08f3ab96dcd80b467e681ab165839faee3b30dfd9cabb",
+          "compressedSize": 2011331,
+          "crc32": "7899c9a2"
+        },
+        "extractedToDisk": false
+      },
+      "database": {
+        "filename": "en.sqlite",
+        "byteLength": 8003584,
+        "sha256": "20e794ba8a0549dee3e08f3ab96dcd80b467e681ab165839faee3b30dfd9cabb",
+        "sourceIdentity": "NOT VERIFIED",
+        "datasetVersion": null,
+        "publisher": null,
+        "hadithCount": null,
+        "adapterVerified": false,
+        "imported": false,
+        "publicEligible": false,
+        "aiEligible": false,
+        "format": "SQLite",
+        "readOnly": true,
+        "trustedSchema": false,
+        "extensionLoading": false,
+        "tables": [
+          {
+            "name": "categories",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "pk": 1
+              },
+              {
+                "cid": 1,
+                "name": "title",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 2,
+                "name": "num",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 3,
+                "name": "parent_id",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              }
+            ]
+          },
+          {
+            "name": "category_hadeeth",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "pk": 1
+              },
+              {
+                "cid": 1,
+                "name": "category_id",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 2,
+                "name": "hadeeth_id",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              }
+            ]
+          },
+          {
+            "name": "hadeeths",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "pk": 1
+              },
+              {
+                "cid": 1,
+                "name": "title",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 2,
+                "name": "hadeeth",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 3,
+                "name": "explanation",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 4,
+                "name": "hints",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 5,
+                "name": "hadeeth_ar",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 6,
+                "name": "grade",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 7,
+                "name": "attribution",
+                "type": "TEXT",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 8,
+                "name": "tarteeb",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              },
+              {
+                "cid": 9,
+                "name": "ar_version",
+                "type": "INTEGER",
+                "notnull": 1,
+                "pk": 0
+              }
+            ]
+          },
+          {
+            "name": "sqlite_sequence",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "name",
+                "type": "",
+                "notnull": 0,
+                "pk": 0
+              },
+              {
+                "cid": 1,
+                "name": "seq",
+                "type": "",
+                "notnull": 0,
+                "pk": 0
+              }
+            ]
+          }
+        ],
+        "schemaObjects": [
+          {
+            "type": "index",
+            "name": "tarteeb",
+            "definitionSha256": "b4dc57c43370ba9b0944d92019a46bf025eeaf1ceaedce7d890f4f7fe9455b49"
+          },
+          {
+            "type": "table",
+            "name": "categories",
+            "definitionSha256": "67d1e46d764f776c18b1017f93e4211e8fd736bd40d68cd643099827774a9eac"
+          },
+          {
+            "type": "table",
+            "name": "category_hadeeth",
+            "definitionSha256": "22a530f2267fba607cccace06655f94b725e8fa31417df79c0c4742065a1e660"
+          },
+          {
+            "type": "table",
+            "name": "hadeeths",
+            "definitionSha256": "4bf2e6298c4c15b4c685f6a2ab02e3f27ff25e27f7f8163e1ac38a13b75a9045"
+          },
+          {
+            "type": "table",
+            "name": "sqlite_sequence",
+            "definitionSha256": "4cb1eaf14467f226196148cb5688569660cb290d414bae4c1c450b149b62befd"
+          }
+        ],
+        "integrity": "ok",
+        "encoding": "UTF-8",
+        "foreignKeyCheck": "ok",
+        "foreignKeyErrors": 0
+      },
+      "archiveDatabaseBytesMatch": true,
+      "notices": [],
+      "metadata": []
+    }
+  ],
+  "content": {
+    "coverage": {
+      "ar": {
+        "hadithRecords": 3582,
+        "explanations": 3582,
+        "nonemptyBenefitFields": 3578,
+        "benefits": 16060,
+        "rawGradeFields": 3582,
+        "distinctRawGrades": 50,
+        "originalReferenceFields": 3581,
+        "attributionFields": 3582,
+        "categories": 493,
+        "categoryLinks": 4896,
+        "duplicateIdentifiers": 0,
+        "invalidCategoryReferences": 0,
+        "invalidHadithReferences": 0,
+        "emptyNarrations": 0
+      },
+      "en": {
+        "hadithRecords": 2328,
+        "explanations": 2328,
+        "nonemptyBenefitFields": 854,
+        "benefits": 3652,
+        "rawGradeFields": 2328,
+        "distinctRawGrades": 26,
+        "originalReferenceFields": 0,
+        "attributionFields": 2328,
+        "categories": 452,
+        "categoryLinks": 3160,
+        "duplicateIdentifiers": 0,
+        "invalidCategoryReferences": 0,
+        "invalidHadithReferences": 0,
+        "emptyNarrations": 0
+      }
+    },
+    "alignment": {
+      "englishIdentifiers": 2328,
+      "missingEnglishTranslations": 1254,
+      "exactLinkedTranslations": 2326,
+      "issues": [
+        {
+          "providerId": "5457",
+          "reason": "ARABIC_TEXT_MISMATCH"
+        },
+        {
+          "providerId": "65065",
+          "reason": "ARABIC_REVISION_MISMATCH"
+        },
+        {
+          "providerId": "65065",
+          "reason": "ARABIC_TEXT_MISMATCH"
+        }
+      ],
+      "unresolvedEnglishRecords": 2
+    },
+    "snapshotId": "snapshot-acf8019c9155f33f708936d9",
+    "publishedDatasetVersion": null,
+    "publisher": null,
+    "translator": null,
+    "gradingAuthority": null,
+    "narratorField": null,
+    "embeddedCopyright": null,
+    "sourceFieldPreservation": "EXACT_ALL_PROVIDER_COLUMNS",
+    "envelopeValidation": "PASS",
+    "citationsPrepared": 39768,
+    "persistentImportedRecords": 0,
+    "publicEligibleRecords": 0,
+    "aiEligibleRecords": 0
+  },
+  "sourceSpecificAdapter": "ACTUAL_SQLITE_SCHEMA_VERIFIED",
+  "actualImportedHadithRecords": 0
+}

@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "ES2023",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "skipLibCheck": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": [
+    "knowledge/core/**/*.ts",
+    "scripts/knowledge/**/*.ts",
+    "tests/knowledge.spec.ts",
+    "tests/knowledge-real.spec.ts",
+    "tests/knowledge-local.spec.ts",
+    "tests/hadith.spec.ts",
+    "tests/hadith-archives.spec.ts",
+    "tests/hadith-real.spec.ts"
+  ]
+}

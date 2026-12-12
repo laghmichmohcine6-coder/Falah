@@ -1,0 +1,1208 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "arabicTitle": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "institution": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "author": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "publisher": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "edition": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "language": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": ["ar", "en"]
+            },
+            "minItems": 1,
+            "maxItems": 2,
+            "uniqueItems": true
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "quran",
+              "translation",
+              "hadith",
+              "tafsir",
+              "education",
+              "fixture"
+            ]
+          },
+          "officialWebsite": {
+            "type": "string",
+            "format": "uri",
+            "maxLength": 4096
+          },
+          "datasetLocation": {
+            "oneOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "licenseIdentifier": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "licenseUrl": {
+            "oneOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "attribution": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "permissions": {
+            "type": "object",
+            "properties": {
+              "storage": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              },
+              "redistribution": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              },
+              "modification": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              },
+              "normalization": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              },
+              "retrieval": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              },
+              "ai": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              },
+              "training": {
+                "type": "object",
+                "properties": {
+                  "status": {
+                    "type": "string",
+                    "enum": ["ALLOWED", "DENIED", "UNKNOWN"]
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "conditions": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 4096
+                    },
+                    "minItems": 0,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  }
+                },
+                "required": ["status", "evidenceIds", "conditions"],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "storage",
+              "redistribution",
+              "modification",
+              "normalization",
+              "retrieval",
+              "ai",
+              "training"
+            ],
+            "additionalProperties": false
+          },
+          "dateChecked": {
+            "type": "string",
+            "format": "date"
+          },
+          "datasetVersion": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "provenance": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "state": {
+            "type": "string",
+            "enum": [
+              "CANDIDATE",
+              "LICENSE_PENDING",
+              "LICENSE_VERIFIED",
+              "CONTENT_REVIEW_PENDING",
+              "APPROVED_FOR_INGESTION",
+              "APPROVED_FOR_PUBLICATION",
+              "REJECTED",
+              "SUSPENDED"
+            ]
+          },
+          "reviews": {
+            "type": "object",
+            "properties": {
+              "license": {
+                "type": "object",
+                "properties": {
+                  "actorId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "artifactSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "actorId",
+                  "evidenceIds",
+                  "date",
+                  "artifactSha256"
+                ],
+                "additionalProperties": false
+              },
+              "source": {
+                "type": "object",
+                "properties": {
+                  "actorId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "artifactSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "actorId",
+                  "evidenceIds",
+                  "date",
+                  "artifactSha256"
+                ],
+                "additionalProperties": false
+              },
+              "technical": {
+                "type": "object",
+                "properties": {
+                  "actorId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "artifactSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "actorId",
+                  "evidenceIds",
+                  "date",
+                  "artifactSha256"
+                ],
+                "additionalProperties": false
+              },
+              "scholarly": {
+                "type": "object",
+                "properties": {
+                  "actorId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "artifactSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "actorId",
+                  "evidenceIds",
+                  "date",
+                  "artifactSha256"
+                ],
+                "additionalProperties": false
+              },
+              "editorial": {
+                "type": "object",
+                "properties": {
+                  "actorId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "artifactSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "actorId",
+                  "evidenceIds",
+                  "date",
+                  "artifactSha256"
+                ],
+                "additionalProperties": false
+              },
+              "publication": {
+                "type": "object",
+                "properties": {
+                  "actorId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "evidenceIds": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "minItems": 1,
+                    "maxItems": 100,
+                    "uniqueItems": true
+                  },
+                  "date": {
+                    "type": "string",
+                    "format": "date"
+                  },
+                  "artifactSha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$",
+                    "maxLength": 64
+                  }
+                },
+                "required": [
+                  "actorId",
+                  "evidenceIds",
+                  "date",
+                  "artifactSha256"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [],
+            "additionalProperties": false
+          },
+          "reviewNotes": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "minItems": 0,
+            "maxItems": 100
+          },
+          "limitations": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            "minItems": 0,
+            "maxItems": 100
+          },
+          "evidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "minItems": 0,
+            "maxItems": 100,
+            "uniqueItems": true
+          },
+          "artifacts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "datasetVersion": {
+                  "type": "string",
+                  "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+                  "maxLength": 64
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[a-f0-9]{64}$",
+                  "maxLength": 64
+                },
+                "byteLength": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 33554432
+                },
+                "format": {
+                  "type": "string",
+                  "enum": ["falah-json-v1", "tanzil-pipe-v1"]
+                },
+                "officialUrl": {
+                  "type": "string",
+                  "format": "uri",
+                  "maxLength": 4096
+                },
+                "acquiredAt": {
+                  "type": "string",
+                  "format": "date"
+                },
+                "expectedRecords": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 25000
+                },
+                "profile": {
+                  "oneOf": [
+                    {
+                      "type": "object",
+                      "properties": {
+                        "numbering": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                          "maxLength": 160
+                        },
+                        "script": {
+                          "type": "string",
+                          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                          "maxLength": 160
+                        },
+                        "coverage": {
+                          "type": "string",
+                          "enum": ["complete", "partial"]
+                        },
+                        "expectedSurahs": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 1000000
+                        },
+                        "expectedAyahs": {
+                          "type": "integer",
+                          "minimum": 1,
+                          "maximum": 1000000
+                        },
+                        "surahAyahCounts": {
+                          "type": "array",
+                          "items": {
+                            "type": "integer",
+                            "minimum": 1,
+                            "maximum": 1000000
+                          },
+                          "minItems": 1,
+                          "maxItems": 114
+                        },
+                        "evidenceIds": {
+                          "type": "array",
+                          "items": {
+                            "type": "string",
+                            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                            "maxLength": 160
+                          },
+                          "minItems": 1,
+                          "maxItems": 100,
+                          "uniqueItems": true
+                        },
+                        "surahs": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "number": {
+                                "type": "integer",
+                                "minimum": 1,
+                                "maximum": 1000000
+                              },
+                              "arabicName": {
+                                "type": "string",
+                                "minLength": 1,
+                                "maxLength": 4096
+                              },
+                              "transliteration": {
+                                "oneOf": [
+                                  {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 4096
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ]
+                              },
+                              "englishName": {
+                                "oneOf": [
+                                  {
+                                    "type": "string",
+                                    "minLength": 1,
+                                    "maxLength": 4096
+                                  },
+                                  {
+                                    "type": "null"
+                                  }
+                                ]
+                              }
+                            },
+                            "required": [
+                              "number",
+                              "arabicName",
+                              "transliteration",
+                              "englishName"
+                            ],
+                            "additionalProperties": false
+                          },
+                          "minItems": 1,
+                          "maxItems": 114
+                        }
+                      },
+                      "required": [
+                        "numbering",
+                        "script",
+                        "coverage",
+                        "expectedSurahs",
+                        "expectedAyahs",
+                        "surahAyahCounts",
+                        "evidenceIds",
+                        "surahs"
+                      ],
+                      "additionalProperties": false
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "notices": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "minLength": 1,
+                        "maxLength": 4096
+                      },
+                      "sha256": {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$",
+                        "maxLength": 64
+                      }
+                    },
+                    "required": ["file", "sha256"],
+                    "additionalProperties": false
+                  },
+                  "minItems": 1,
+                  "maxItems": 20
+                },
+                "upstreamFiles": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "file": {
+                        "type": "string",
+                        "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,159}$",
+                        "maxLength": 160
+                      },
+                      "sha256": {
+                        "type": "string",
+                        "pattern": "^[a-f0-9]{64}$",
+                        "maxLength": 64
+                      },
+                      "byteLength": {
+                        "type": "integer",
+                        "minimum": 1,
+                        "maximum": 33554432
+                      }
+                    },
+                    "required": ["file", "sha256", "byteLength"],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 16,
+                  "uniqueItems": true
+                }
+              },
+              "required": [
+                "datasetVersion",
+                "sha256",
+                "byteLength",
+                "format",
+                "officialUrl",
+                "acquiredAt",
+                "expectedRecords",
+                "profile",
+                "notices"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 0,
+            "maxItems": 100
+          },
+          "synthetic": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "arabicTitle",
+          "institution",
+          "author",
+          "publisher",
+          "edition",
+          "language",
+          "category",
+          "officialWebsite",
+          "datasetLocation",
+          "licenseIdentifier",
+          "licenseUrl",
+          "attribution",
+          "permissions",
+          "dateChecked",
+          "datasetVersion",
+          "provenance",
+          "state",
+          "reviews",
+          "reviewNotes",
+          "limitations",
+          "evidenceIds",
+          "artifacts",
+          "synthetic"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 1000
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "observation",
+              "license",
+              "source",
+              "technical",
+              "scholarly",
+              "editorial",
+              "publication"
+            ]
+          },
+          "url": {
+            "oneOf": [
+              {
+                "type": "string",
+                "format": "uri",
+                "maxLength": 4096
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "checkedAt": {
+            "type": "string",
+            "format": "date"
+          },
+          "checkedBy": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "summary": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "sourceId": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "artifactSha256": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "recordSha256": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-f0-9]{64}$",
+                "maxLength": 64
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "kind",
+          "url",
+          "checkedAt",
+          "checkedBy",
+          "summary",
+          "sourceId",
+          "artifactSha256",
+          "recordSha256"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 10000
+    },
+    "reviewers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "displayName": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "enum": [
+                "license_reviewer",
+                "source_verifier",
+                "technical_reviewer",
+                "scholarly_reviewer",
+                "editorial_reviewer",
+                "publisher"
+              ]
+            },
+            "minItems": 1,
+            "maxItems": 6,
+            "uniqueItems": true
+          },
+          "qualificationEvidenceIds": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "minItems": 1,
+            "maxItems": 100,
+            "uniqueItems": true
+          }
+        },
+        "required": ["id", "displayName", "roles", "qualificationEvidenceIds"],
+        "additionalProperties": false
+      },
+      "minItems": 0,
+      "maxItems": 1000
+    },
+    "topics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "labels": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              }
+            },
+            "required": ["en", "ar"],
+            "additionalProperties": false
+          },
+          "descriptions": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "ar": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              }
+            },
+            "required": ["en", "ar"],
+            "additionalProperties": false
+          },
+          "parent": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                "maxLength": 160
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "related": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "minItems": 0,
+            "maxItems": 30,
+            "uniqueItems": true
+          },
+          "aliases": {
+            "type": "object",
+            "properties": {
+              "en": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "minItems": 1,
+                "maxItems": 20,
+                "uniqueItems": true
+              },
+              "ar": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                "minItems": 1,
+                "maxItems": 20,
+                "uniqueItems": true
+              }
+            },
+            "required": ["en", "ar"],
+            "additionalProperties": false
+          }
+        },
+        "required": [
+          "id",
+          "labels",
+          "descriptions",
+          "parent",
+          "related",
+          "aliases"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1,
+      "maxItems": 1000
+    }
+  },
+  "required": ["schemaVersion", "sources", "evidence", "reviewers", "topics"],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:falah:knowledge:registry:1",
+  "$defs": {}
+}

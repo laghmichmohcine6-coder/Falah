@@ -1,0 +1,4 @@
+Source metadata header retained verbatim:
+<quran type="metadata" version="1.0" copyright="(C) 2008-2009 Tanzil.info" license="cc-by">
+Source: https://tanzil.net/docs/Quran_Metadata
+Original quran-data.xml is preserved in full. The supplied cc-by declaration is not assigned an invented license version.

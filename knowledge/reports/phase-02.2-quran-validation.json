@@ -1,0 +1,184 @@
+{
+  "phase": "02.2",
+  "purpose": "technical-validation-and-review-proposal",
+  "imported": false,
+  "publicationEligible": false,
+  "acquisition": "Founder acquired; originals matched locally; no repeated download",
+  "files": [
+    {
+      "file": "quran-uthmani.txt",
+      "byteLength": 1396684,
+      "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+      "founderHashMatch": true
+    },
+    {
+      "file": "quran-data.xml",
+      "byteLength": 77234,
+      "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+      "founderHashMatch": true
+    },
+    {
+      "file": "quranenc-en-list.json",
+      "byteLength": 2552,
+      "sha256": "7ac57322e76abe106c4d30dee5462f9ae798998fda4b6fc9e00dde7bfe45d145",
+      "founderHashMatch": true
+    },
+    {
+      "file": "english_rwwad.sqlite",
+      "byteLength": 1277952,
+      "sha256": "9ec339776c3a2bdab7dbd922d99ffd14a9e0699d62fca98741207ae73916524a",
+      "founderHashMatch": true
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "copyright": "(C) 2008-2009 Tanzil.info",
+    "license": "cc-by",
+    "founderProfileMatches": true
+  },
+  "tanzil": {
+    "purpose": "acquisition-preflight-only",
+    "synthetic": false,
+    "imported": false,
+    "publicationEligible": false,
+    "sourceId": "tanzil-quran",
+    "declaredRelease": "1.1",
+    "releaseIndependentlyAuthenticated": false,
+    "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+    "byteLength": 1396684,
+    "surahs": 114,
+    "ayahs": 6236,
+    "utf8": "PASS",
+    "sequence": "PASS",
+    "canonicalText": "PRESERVED_WITHOUT_NORMALIZATION",
+    "notice": {
+      "commentLines": 28,
+      "completenessReview": "PENDING",
+      "originalFileMustBeRetained": true,
+      "all28LinesInspected": true,
+      "sha256": "72493509d507314f60c018fd33aa57d9064a0de42be8926745e4953f59925c62",
+      "preservedFile": "tanzil-uthmani-1.1-original-notice.txt",
+      "copyrightYearInAcquiredFile": "2007-2026",
+      "copyrightYearOnWebLicensePage": "2007-2021",
+      "legalReview": "PENDING"
+    },
+    "basmala": {
+      "firstAyahSha256": "1ad501ee473ec3953c6d669513e2ae2550ad333577aef0f156926b52f6972b61",
+      "chapterOpeningPrefixMatches": 111,
+      "tawbahStartsWithFirstAyah": false,
+      "conventionReview": "PENDING",
+      "policy": "Never insert, remove, split or renumber Basmala; retain supplied verse fields.",
+      "technicalConvention": "PASS — official Tanzil explanation matches actual structure",
+      "variantSurahs": [
+        95,
+        97
+      ],
+      "variantCodepoint": "U+0651 after initial U+0628",
+      "countedOpenings": 113,
+      "officialDocumentation": "https://tanzil.net/docs/a_note_on_bismillah",
+      "scholarlyReview": "PENDING"
+    },
+    "authenticity": "NOT ESTABLISHED BY LOCAL CHECKSUM",
+    "scholarlyReview": "PENDING"
+  },
+  "rowwad": {
+    "sourceId": "quranenc-translations",
+    "translationKey": "english_rwwad",
+    "version": "1.0.21",
+    "rawSha256": "9ec339776c3a2bdab7dbd922d99ffd14a9e0699d62fca98741207ae73916524a",
+    "metadataSha256": "7ac57322e76abe106c4d30dee5462f9ae798998fda4b6fc9e00dde7bfe45d145",
+    "schema": [
+      {
+        "type": "table",
+        "name": "translations",
+        "tbl_name": "translations",
+        "sql": "CREATE TABLE \"translations\" (\n\t\"id\"\tINTEGER NOT NULL,\n\t\"sura\"\tINTEGER,\n\t\"aya\"\tINTEGER,\n\t\"translation\"\tTEXT,\n\t\"footnotes\"\tTEXT,\n\tPRIMARY KEY(\"id\")\n)"
+      }
+    ],
+    "columns": [
+      {
+        "cid": 0,
+        "name": "id",
+        "type": "INTEGER",
+        "notnull": 1,
+        "dflt_value": null,
+        "pk": 1
+      },
+      {
+        "cid": 1,
+        "name": "sura",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 2,
+        "name": "aya",
+        "type": "INTEGER",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 3,
+        "name": "translation",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      },
+      {
+        "cid": 4,
+        "name": "footnotes",
+        "type": "TEXT",
+        "notnull": 0,
+        "dflt_value": null,
+        "pk": 0
+      }
+    ],
+    "indexes": [],
+    "encoding": "UTF-8",
+    "integrity": "ok",
+    "foreignKeyErrors": 0,
+    "totalRows": 6236,
+    "alignedReferences": 6236,
+    "missing": 0,
+    "duplicates": 0,
+    "unexpectedReferences": 0,
+    "emptyTranslations": 0,
+    "nonemptyFootnotes": 2216,
+    "emptyFootnotes": 4020,
+    "numericTextMarkers": 2640,
+    "numericNoteMarkers": 2640,
+    "markerMismatches": 0,
+    "publisherInDatabase": null,
+    "translatorInDatabase": null,
+    "versionInDatabase": null,
+    "copyrightInDatabase": null,
+    "versionBinding": "Founder acquisition and retained official list; no embedded database version or provider signature",
+    "canonicalTextPreservation": "Exact SQLite TEXT bytes verified against fatal UTF-8 decoding; no trimming or normalization",
+    "publicationEligible": false,
+    "imported": false
+  },
+  "prepared": {
+    "surahs": 114,
+    "ayahs": 6236,
+    "translations": 6236,
+    "citationsValidated": 18822,
+    "translationEnvelope": "english-rwwad-1.0.21.falah.json",
+    "translationEnvelopeSha256": "b8900686b73f338f1b564bd52f5b592aba47a3797377e2d7da676fdd2d3abdc6",
+    "translationEnvelopeBytes": 15813878
+  },
+  "approvals": {
+    "legal": "PENDING",
+    "provenance": "PENDING",
+    "technical": "PENDING_REVIEWER_DECISION",
+    "scholarly": "PENDING",
+    "publication": "BLOCKED",
+    "aiRetrieval": "BLOCKED"
+  },
+  "missingMetadata": [
+    "Rowwad publisher identity and print edition absent from acquired files; confirmation required before source approval"
+  ]
+}

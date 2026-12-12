@@ -1,0 +1,65 @@
+{
+  "purpose": "Unassigned genuine reviewer decisions required before persistent import",
+  "sources": [
+    {
+      "sourceId": "tanzil-quran",
+      "artifactSha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+      "state": "LICENSE_PENDING",
+      "requiredForDraftImport": [
+        {
+          "gate": "license",
+          "actorId": null,
+          "decision": "PENDING",
+          "preparedEvidenceId": "tanzil-quran-phase-02-2-license-evidence"
+        },
+        {
+          "gate": "source",
+          "actorId": null,
+          "decision": "PENDING",
+          "preparedEvidenceId": "tanzil-quran-phase-02-2-source-evidence"
+        },
+        {
+          "gate": "technical",
+          "actorId": null,
+          "decision": "PENDING",
+          "preparedEvidenceId": "tanzil-quran-phase-02-2-technical-evidence"
+        }
+      ],
+      "metadataBlockers": [],
+      "scholarlyReview": "PENDING",
+      "publicPublication": "BLOCKED",
+      "aiRetrieval": "BLOCKED"
+    },
+    {
+      "sourceId": "quranenc-translations",
+      "artifactSha256": "b8900686b73f338f1b564bd52f5b592aba47a3797377e2d7da676fdd2d3abdc6",
+      "state": "LICENSE_PENDING",
+      "requiredForDraftImport": [
+        {
+          "gate": "license",
+          "actorId": null,
+          "decision": "PENDING",
+          "preparedEvidenceId": "quranenc-translations-phase-02-2-license-evidence"
+        },
+        {
+          "gate": "source",
+          "actorId": null,
+          "decision": "PENDING",
+          "preparedEvidenceId": "quranenc-translations-phase-02-2-source-evidence"
+        },
+        {
+          "gate": "technical",
+          "actorId": null,
+          "decision": "PENDING",
+          "preparedEvidenceId": "quranenc-translations-phase-02-2-technical-evidence"
+        }
+      ],
+      "metadataBlockers": [
+        "Publisher identity must be genuinely confirmed; no embedded publisher/print edition in acquired files"
+      ],
+      "scholarlyReview": "PENDING",
+      "publicPublication": "BLOCKED",
+      "aiRetrieval": "BLOCKED"
+    }
+  ]
+}

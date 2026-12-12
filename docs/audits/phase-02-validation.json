@@ -1,0 +1,1685 @@
+{
+  "date": "2026-11-26",
+  "result": "PASS — local infrastructure only",
+  "localURL": "http://127.0.0.1:5176/",
+  "automatedTests": {
+    "frontend": 112,
+    "knowledge": 52,
+    "total": 164
+  },
+  "reports": {
+    "homepage": {
+      "base": "http://127.0.0.1:5176",
+      "reports": [
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 320,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 375,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 390,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 768,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 1024,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 1440,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 1920,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 320,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 375,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 390,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 768,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 1024,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 1440,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 1920,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 320,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 375,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 390,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 768,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 1024,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 1440,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 1920,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 320,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 375,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 390,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 768,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 1024,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 1440,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 1920,
+          "overflow": false,
+          "axeViolations": 0,
+          "fonts": [
+            {
+              "family": "Manrope Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Inter Variable",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "Noto Kufi Arabic Variable",
+              "weight": "400",
+              "loadedFaces": 2,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "400",
+              "loadedFaces": 1,
+              "ready": true
+            },
+            {
+              "family": "IBM Plex Sans Arabic",
+              "weight": "500",
+              "loadedFaces": 1,
+              "ready": true
+            }
+          ]
+        }
+      ],
+      "result": "passed"
+    },
+    "assistant": {
+      "base": "http://127.0.0.1:5176",
+      "reports": [
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 320,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 375,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 390,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 768,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 1024,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 1440,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "width": 1920,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "page": "/",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "light",
+          "page": "/knowledge-assistant",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 320,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 375,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 390,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 768,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 1024,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 1440,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "width": 1920,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "page": "/",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "en",
+          "theme": "dark",
+          "page": "/knowledge-assistant",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 320,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 375,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 390,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 768,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 1024,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 1440,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "width": 1920,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "page": "/",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "light",
+          "page": "/knowledge-assistant",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 320,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 375,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 390,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 768,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 1024,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 1440,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "width": 1920,
+          "page": "assistant",
+          "axeViolations": 0,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "page": "/",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        },
+        {
+          "language": "ar",
+          "theme": "dark",
+          "page": "/knowledge-assistant",
+          "textResize": "200%",
+          "width": 768,
+          "overflow": false
+        }
+      ],
+      "result": "PASS"
+    },
+    "production": [
+      {
+        "language": "en",
+        "theme": "light",
+        "families": {
+          "heading": "\"Manrope Variable\", sans-serif",
+          "body": "\"Inter Variable\", sans-serif"
+        },
+        "result": "PASS"
+      },
+      {
+        "language": "en",
+        "theme": "dark",
+        "families": {
+          "heading": "\"Manrope Variable\", sans-serif",
+          "body": "\"Inter Variable\", sans-serif"
+        },
+        "result": "PASS"
+      },
+      {
+        "language": "ar",
+        "theme": "light",
+        "families": {
+          "heading": "\"Noto Kufi Arabic Variable\", Tahoma, sans-serif",
+          "body": "\"IBM Plex Sans Arabic\", Tahoma, sans-serif"
+        },
+        "result": "PASS"
+      },
+      {
+        "language": "ar",
+        "theme": "dark",
+        "families": {
+          "heading": "\"Noto Kufi Arabic Variable\", Tahoma, sans-serif",
+          "body": "\"IBM Plex Sans Arabic\", Tahoma, sans-serif"
+        },
+        "result": "PASS"
+      }
+    ],
+    "registry": {
+      "result": "PASS",
+      "registrySha256": "b16ed286b1bb5928e327f8a271f8a6f0a1b08ee2d3bb60f5206a569caaf1e273",
+      "sources": 11,
+      "topics": 22,
+      "assignedReviewers": 0,
+      "ingestionApproved": 0,
+      "publicationApproved": 0
+    },
+    "store": {
+      "result": "PASS",
+      "counts": {
+        "sources": 11,
+        "records": 0,
+        "surah": 0,
+        "ayah": 0,
+        "translation": 0,
+        "hadith": 0,
+        "tafsir": 0,
+        "education": 0,
+        "published": 0,
+        "synthetic": 0
+      },
+      "verifiedRecordHashes": 0,
+      "realQuranIntegrity": "NOT TESTED — no real Quran dataset",
+      "registrySha256": "b16ed286b1bb5928e327f8a271f8a6f0a1b08ee2d3bb60f5206a569caaf1e273"
+    },
+    "boundaries": {
+      "result": "PASS",
+      "date": "2026-11-26",
+      "checks": [
+        {
+          "route": "/knowledge/registry/sources.json",
+          "status": 403,
+          "contentLeaked": false
+        },
+        {
+          "route": "/knowledge/datasets/incoming/README.md",
+          "status": 403,
+          "contentLeaked": false
+        },
+        {
+          "route": "/.local/knowledge/falah.sqlite",
+          "status": 403,
+          "contentLeaked": false
+        },
+        {
+          "route": "/.env.phase02-canary",
+          "status": 403,
+          "contentLeaked": false
+        }
+      ],
+      "src": [
+        {
+          "file": "src/main.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/app/App.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/features/modules.ts",
+          "unchanged": true
+        },
+        {
+          "file": "src/hooks/useTheme.ts",
+          "unchanged": true
+        },
+        {
+          "file": "src/i18n/index.ts",
+          "unchanged": true
+        },
+        {
+          "file": "src/pages/HomePage.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/pages/InfoPage.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/pages/ModulePage.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/pages/NotFoundPage.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/styles/index.css",
+          "change": "Tailwind source detection limited to src only; declarations unchanged"
+        },
+        {
+          "file": "src/utils/preferences.ts",
+          "unchanged": true
+        },
+        {
+          "file": "src/i18n/locales/ar/translation.json",
+          "unchanged": true
+        },
+        {
+          "file": "src/i18n/locales/en/translation.json",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/assistant/AssistantPreview.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/layout/Footer.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/layout/Header.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/ui/Brand.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/ui/Foundations.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/ui/LanguageSelector.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/ui/LearningCards.tsx",
+          "unchanged": true
+        },
+        {
+          "file": "src/components/ui/PathwayArt.tsx",
+          "unchanged": true
+        }
+      ],
+      "lockfileUnchanged": true,
+      "knowledgeNotInBuild": true,
+      "builtFiles": 41
+    }
+  },
+  "screenshots": [
+    {
+      "file": "docs/screenshots/phase-02/ar-dark-1440.png",
+      "width": 1440,
+      "height": 7104,
+      "sha256": "2e940f4a0194c65a9a8aeeb9f1f2fab42dde544c8a807f6e44ee1942c7b2aee9"
+    },
+    {
+      "file": "docs/screenshots/phase-02/ar-dark-390.png",
+      "width": 390,
+      "height": 11184,
+      "sha256": "f42f8568c858d95e3a45d163ef534dbc5c4925421e87a602e349656b9bef534d"
+    },
+    {
+      "file": "docs/screenshots/phase-02/ar-light-1440.png",
+      "width": 1440,
+      "height": 7104,
+      "sha256": "c520ffafb636db499b3f8521d86915c81c96cfb0c88130945cf2a3628e8035d8"
+    },
+    {
+      "file": "docs/screenshots/phase-02/ar-light-390.png",
+      "width": 390,
+      "height": 11184,
+      "sha256": "84a22f00f766f7d7163b97cffd1419b06baf54c54299107eade9c9eaa76f08f0"
+    },
+    {
+      "file": "docs/screenshots/phase-02/arabic-hero.png",
+      "width": 1280,
+      "height": 723,
+      "sha256": "435263e1a2ca55faa50a877c21e5a54e914d41183663adf265721966598e561a"
+    },
+    {
+      "file": "docs/screenshots/phase-02/assistant-1440.png",
+      "width": 1440,
+      "height": 3691,
+      "sha256": "0d7543e574c9644a73fdfe0819cb688f30080cd64cdcfa8ba0a1f6afb7992968"
+    },
+    {
+      "file": "docs/screenshots/phase-02/assistant-390.png",
+      "width": 390,
+      "height": 5574,
+      "sha256": "46a8407d650874fe27bd4ec909cd46110d8d685cf7cbcf712fa8eced7cc4d4bf"
+    },
+    {
+      "file": "docs/screenshots/phase-02/assistant-homepage.png",
+      "width": 1280,
+      "height": 1042,
+      "sha256": "4eeb30ff928945d28038ff1b950e96c9fc2a35a838b9d344c9ae57002831cd78"
+    },
+    {
+      "file": "docs/screenshots/phase-02/assistant-states.png",
+      "width": 1280,
+      "height": 1337,
+      "sha256": "70a5206781d3ca52680b1571ad9a73632f16fb0b126a26debaf79b398c9484c8"
+    },
+    {
+      "file": "docs/screenshots/phase-02/desktop-hero.png",
+      "width": 1280,
+      "height": 723,
+      "sha256": "251e5fcd2a90295b6a598c4f2ee4aa65cd24db16890530c5bf8894b666e94ed8"
+    },
+    {
+      "file": "docs/screenshots/phase-02/en-dark-1440.png",
+      "width": 1440,
+      "height": 7034,
+      "sha256": "21e3f9e5e2c2ff541de86e03014e083326abb520c43526515dbee18869d39c70"
+    },
+    {
+      "file": "docs/screenshots/phase-02/en-dark-390.png",
+      "width": 390,
+      "height": 11705,
+      "sha256": "13839bb9f04ef5fabb829e814e4d992e1536c5c3923b6872788c922a74a74e34"
+    },
+    {
+      "file": "docs/screenshots/phase-02/en-light-1440.png",
+      "width": 1440,
+      "height": 7034,
+      "sha256": "55629d6ffee4ca19985b0a0387eaf4e55380191242586f3685e15dedb605e2dc"
+    },
+    {
+      "file": "docs/screenshots/phase-02/en-light-390.png",
+      "width": 390,
+      "height": 11705,
+      "sha256": "344a4d4368c77c30691fbf51a022bc249c49de8136c3d527636ec5dbdde5299f"
+    },
+    {
+      "file": "docs/screenshots/phase-02/visitor-pathways.png",
+      "width": 1280,
+      "height": 1121,
+      "sha256": "144bcefe22664d2384057f84987b34dfc285bb6f601441bb6b85b85b1334bf46"
+    }
+  ],
+  "actualDatasetsImported": 0,
+  "qualifiedReviewers": 0,
+  "formalVisualApproval": false,
+  "manualAccessibilityReview": "NOT TESTED",
+  "datasetReadiness": "BLOCKED",
+  "sourceAcquisition": "BLOCKED — direct local official-source probe EACCES",
+  "npmAudit": "BLOCKED — registry advisories request failed",
+  "phase03": "Not started",
+  "note": "Only synthetic fixture imports were tested. No real Quran, hadith, tafsir, translation or lesson record was imported or approved."
+}

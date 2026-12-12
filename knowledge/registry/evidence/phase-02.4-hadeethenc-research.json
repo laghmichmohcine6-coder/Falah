@@ -1,0 +1,89 @@
+{
+  "checkedAt": "2026-11-27",
+  "purpose": "Official research observations, not an approval or scholarly endorsement",
+  "candidateFile": "knowledge/registry/candidates/hadeethenc.json",
+  "officialPages": [
+    "https://hadeethenc.com/en/home",
+    "https://hadeethenc.com/en/home/about",
+    "https://hadeethenc.com/en/home/developers"
+  ],
+  "officialLinkedApiDocumentation": "https://documenter.getpostman.com/view/5211979/TVev3j7q",
+  "officialLinkedDownloads": [
+    {
+      "language": "ar",
+      "format": "SQLite",
+      "url": "https://hadeethenc.com/en/browse/download/ar/sqlite",
+      "observedAccess": "HTTP 429"
+    },
+    {
+      "language": "en",
+      "format": "SQLite",
+      "url": "https://hadeethenc.com/en/browse/download/en/sqlite",
+      "observedAccess": "HTTP 429"
+    }
+  ],
+  "copyrightObservation": "HadeethEnc.com © 2026 on official site; no selected original file notice acquired.",
+  "methodologyObservation": "Official about page describes Arabic-first compilation, translation, online publication and ongoing development. One official linked item exposes separate narration, translation, classification/reference, explanation, benefits and categories; this does not establish the export schema or independent grading authority.",
+  "samplePageForStructureOnly": "https://hadeethenc.com/en/browse/hadith/4560",
+  "actualCorpusFiles": [],
+  "actualHadithImports": 0,
+  "datasetVersion": null,
+  "publisher": null,
+  "translator": null,
+  "gradingAuthority": null,
+  "operations": {
+    "originalAcquisition": {
+      "status": "CONDITIONAL_PUBLISHED_GRANT_OBSERVED",
+      "conditions": "Published translation download/republication terms require unchanged content, publisher/source credit, visible version, retained version information, correction notification, current editions and appropriate presentation. Exact artifact/content scope and satisfaction of all conditions remain pending."
+    },
+    "privateLocalStorage": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "structuralValidation": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "localDatabaseImport": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "publicDisplay": {
+      "status": "CONDITIONAL_PUBLISHED_GRANT_OBSERVED",
+      "conditions": "Published translation download/republication terms require unchanged content, publisher/source credit, visible version, retained version information, correction notification, current editions and appropriate presentation. Exact artifact/content scope and satisfaction of all conditions remain pending."
+    },
+    "redistribution": {
+      "status": "CONDITIONAL_PUBLISHED_GRANT_OBSERVED",
+      "conditions": "Published translation download/republication terms require unchanged content, publisher/source credit, visible version, retained version information, correction notification, current editions and appropriate presentation. Exact artifact/content scope and satisfaction of all conditions remain pending."
+    },
+    "searchIndexing": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "knowledgeRetrieval": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "generativeAI": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "externalModelProcessing": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "embeddings": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    },
+    "modelTraining": {
+      "status": "UNVERIFIED",
+      "conditions": "No permission inferred for this intended operation."
+    }
+  },
+  "acquisitionBlocked": "Official linked downloads returned HTTP 429. No retries, mirror, guessed API endpoint or local reconstruction.",
+  "apiInspection": "Official developer link resolved to Postman documentation; no usable schema text was exposed by the browsing tool. No endpoints guessed.",
+  "founderDecisionRequired": "Only after exact artifacts, source scope, conditions and intended local operation have been established; no premature signature command offered.",
+  "publicEligible": false,
+  "aiEligible": false
+}

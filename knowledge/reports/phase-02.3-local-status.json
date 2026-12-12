@@ -1,0 +1,11 @@
+{
+  "classification": "LOCAL_DEVELOPMENT",
+  "status": "AWAITING_EXPLICIT_FOUNDER_DECISION",
+  "counts": {
+    "surah": 0,
+    "ayah": 0,
+    "translation": 0
+  },
+  "publicEligible": 0,
+  "aiEligible": 0
+}

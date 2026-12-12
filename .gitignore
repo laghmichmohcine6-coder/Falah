@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.local/
+test-results/
+*.tsbuildinfo
+knowledge/datasets/incoming/*
+!knowledge/datasets/incoming/README.md
+knowledge/datasets/raw/*
+!knowledge/datasets/raw/README.md
+knowledge/datasets/processed/*
+!knowledge/datasets/processed/README.md
+knowledge/exports/*
+!knowledge/exports/README.md

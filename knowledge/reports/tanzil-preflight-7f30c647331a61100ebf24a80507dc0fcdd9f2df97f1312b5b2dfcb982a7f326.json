@@ -1,0 +1,30 @@
+{
+  "purpose": "acquisition-preflight-only",
+  "synthetic": false,
+  "imported": false,
+  "publicationEligible": false,
+  "sourceId": "tanzil-quran",
+  "declaredRelease": "1.1",
+  "releaseIndependentlyAuthenticated": false,
+  "sha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+  "byteLength": 1396684,
+  "surahs": 114,
+  "ayahs": 6236,
+  "utf8": "PASS",
+  "sequence": "PASS",
+  "canonicalText": "PRESERVED_WITHOUT_NORMALIZATION",
+  "notice": {
+    "commentLines": 28,
+    "completenessReview": "PENDING",
+    "originalFileMustBeRetained": true
+  },
+  "basmala": {
+    "firstAyahSha256": "1ad501ee473ec3953c6d669513e2ae2550ad333577aef0f156926b52f6972b61",
+    "chapterOpeningPrefixMatches": 111,
+    "tawbahStartsWithFirstAyah": false,
+    "conventionReview": "PENDING",
+    "policy": "Never insert, remove, split or renumber Basmala; retain supplied verse fields."
+  },
+  "authenticity": "NOT ESTABLISHED BY LOCAL CHECKSUM",
+  "scholarlyReview": "PENDING"
+}

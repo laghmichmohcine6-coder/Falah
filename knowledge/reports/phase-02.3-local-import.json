@@ -1,0 +1,63 @@
+{
+  "classification": "LOCAL_DEVELOPMENT",
+  "store": ".local/knowledge/local-development/tanzil-1-1/knowledge.sqlite",
+  "report": {
+    "importId": "c1ecb9a0ee9d9af3f732e3e269cd8e4f2a134caf1b93cc04bc07e4ea1e407e49",
+    "sourceId": "tanzil-quran",
+    "datasetVersion": "1.1",
+    "rawSha256": "7f30c647331a61100ebf24a80507dc0fcdd9f2df97f1312b5b2dfcb982a7f326",
+    "format": "tanzil-pipe-v1",
+    "synthetic": false,
+    "counts": {
+      "surah": 114,
+      "ayah": 6236,
+      "translation": 0,
+      "hadith": 0,
+      "tafsir": 0,
+      "education": 0
+    },
+    "recordCount": 6350,
+    "coverage": "complete",
+    "checks": [
+      "scoped-local-permission-and-explicit-founder-decision",
+      "authorized-artifact-and-notices",
+      "raw-byte-checksum",
+      "strict-schema",
+      "canonical-text-checksums",
+      "duplicate-identities",
+      "source-specific-counts-and-conventions",
+      "citation-and-reference-integrity",
+      "transactional-write"
+    ],
+    "classification": "LOCAL_DEVELOPMENT",
+    "localDecisionId": "945663c28847e68c52d33339f3e5358eb818b83768dac42fb50cc0f920029d11",
+    "upstreamArtifacts": [
+      {
+        "file": "quran-data.xml",
+        "rawFile": "tanzil-quran/1.1/8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a.xml",
+        "sha256": "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a",
+        "byteLength": 77234
+      }
+    ]
+  },
+  "alreadyImported": false,
+  "counts": {
+    "sources": 11,
+    "records": 6350,
+    "surah": 114,
+    "ayah": 6236,
+    "translation": 0,
+    "hadith": 0,
+    "tafsir": 0,
+    "education": 0,
+    "published": 0,
+    "synthetic": 0
+  },
+  "decisionId": "945663c28847e68c52d33339f3e5358eb818b83768dac42fb50cc0f920029d11",
+  "noticeCount": 2,
+  "verifiedEligible": 0,
+  "publicEligible": 0,
+  "aiEligible": 0,
+  "integrity": "ok",
+  "foreignKeyErrors": 0
+}

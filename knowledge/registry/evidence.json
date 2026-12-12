@@ -1,0 +1,123 @@
+[
+  {
+    "id": "tanzil-quran-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://tanzil.net/docs/Text_License",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official text terms identify CC BY 3.0 and allow verbatim copying with attribution, link and retained notice; changes are prohibited. Download page reports version 1.1. Direct local acquisition failed with EACCES. Normalization and AI scope are unresolved.",
+    "sourceId": "tanzil-quran",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "quran-foundation-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://api-docs.quran.foundation/legal/developer-terms/",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Current developer terms distinguish in-application use from dataset redistribution, impose storage/sync restrictions, prohibit model training/development, and distinguish RAG subject to applicable storage/use restrictions. No credentials obtained. This portable offline corpus is not approved.",
+    "sourceId": "quran-foundation",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "quranenc-translations-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://quranenc.com/en/home/api",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Current API/conditions page returned HTTP 429. Earlier phase notes are historical, not current verification. Selected translation, translator, edition, storage, redistribution and machine-use terms remain unverified.",
+    "sourceId": "quranenc-translations",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "king-fahd-complex-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://qurancomplex.gov.sa/",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official portal describes Quran publications, translations, tafsir and digital tools. No selected digital-text distribution or edition-specific reuse/storage/AI grant established.",
+    "sourceId": "king-fahd-complex",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "sunnah-com-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://sunnah.com/developers",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Developer page describes a keyed API covering part of checked data; offline dump is described as not yet available. Code repositories are not a content/translation/grading license. No key requested.",
+    "sourceId": "sunnah-com",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "dorar-hadith-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://dorar.net/",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official portal links hadith and educational encyclopedias and API access. API detail page was inaccessible in this inspection; no storage/redistribution/AI grant established.",
+    "sourceId": "dorar-hadith",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "dorar-education-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://dorar.net/",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Candidate institution for reviewed selection on faith, worship, ethics and related topics. Each work needs an exact edition, permission dossier and FALAH scholarly review; no blanket approval inferred.",
+    "sourceId": "dorar-education",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "ksu-ibn-kathir-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://quran.ksu.edu.sa/tafseer/ibn-katheer/sura1-aya1.html",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official institutional passage page located. Publisher, modern edition, digital transcription rights and exact dataset distribution remain unverified. Historical authorship does not establish modern edition rights.",
+    "sourceId": "ksu-ibn-kathir",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "ksu-al-tabari-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://quran.ksu.edu.sa/tafseer/tabary/sura1-aya1.html",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official institutional passage page located. Publisher, modern edition, digital transcription rights and exact dataset distribution remain unverified. Historical authorship does not establish modern edition rights.",
+    "sourceId": "ksu-al-tabari",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "ksu-al-sadi-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://quran.ksu.edu.sa/tafseer/saadi/sura1-aya1.html",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official institutional passage page located. Publisher, modern edition, digital transcription rights and exact dataset distribution remain unverified. Historical authorship does not establish modern edition rights.",
+    "sourceId": "ksu-al-sadi",
+    "artifactSha256": null,
+    "recordSha256": null
+  },
+  {
+    "id": "islamhouse-education-research-2026-11-26",
+    "kind": "observation",
+    "url": "https://islamhouse.com/en/",
+    "checkedAt": "2026-11-26",
+    "checkedBy": "Codex source-documentation inspection; not a qualified scholarly or legal reviewer",
+    "summary": "Official portal provides introductory and multilingual educational materials and an API link. Rights differ by work/author/translation; selected content and storage/redistribution/machine-use grants remain unverified.",
+    "sourceId": "islamhouse-education",
+    "artifactSha256": null,
+    "recordSha256": null
+  }
+]

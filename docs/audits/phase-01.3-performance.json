@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-26",
+  "method": "Single cold browser-cache local Chrome navigation per language, 1440px, built Vite preview, no CPU/network throttling, one second observation after fonts. Indicative diagnostics only; not Lighthouse, field Core Web Vitals or a performance score.",
+  "observations": [
+    {
+      "locale": "en",
+      "width": 1440,
+      "domContentLoadedMs": 172.29999995231628,
+      "loadMs": 172.89999997615814,
+      "firstContentfulPaintMs": 1412,
+      "lcp": 1412,
+      "cls": 0.001362424994574653,
+      "resources": 8,
+      "encodedResourceBytes": 373771,
+      "external": []
+    },
+    {
+      "locale": "ar",
+      "width": 1440,
+      "domContentLoadedMs": 151.89999997615814,
+      "loadMs": 152.39999997615814,
+      "firstContentfulPaintMs": 580,
+      "lcp": 580,
+      "cls": 0.0025501478256413964,
+      "resources": 9,
+      "encodedResourceBytes": 401535,
+      "external": []
+    }
+  ]
+}

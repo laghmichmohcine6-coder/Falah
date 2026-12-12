@@ -1,0 +1,5 @@
+{
+  "result": "FAIL",
+  "code": "HADITH_ORIGINAL_FILE_AMBIGUOUS",
+  "note": "No approval is implied. For an import, raw authorized bytes may remain quarantined. IMPORT_COMMITTED_EXPORT_PENDING means the SQLite commit succeeded and metadata materialization must be retried."
+}

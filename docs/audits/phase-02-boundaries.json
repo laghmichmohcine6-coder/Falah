@@ -1,0 +1,115 @@
+{
+  "result": "PASS",
+  "date": "2026-11-26",
+  "checks": [
+    {
+      "route": "/knowledge/registry/sources.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/README.md",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/falah.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.env.phase02-canary",
+      "status": 403,
+      "contentLeaked": false
+    }
+  ],
+  "src": [
+    {
+      "file": "src/main.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/app/App.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/features/modules.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/hooks/useTheme.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/i18n/index.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/pages/HomePage.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/pages/InfoPage.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/pages/ModulePage.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/pages/NotFoundPage.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/styles/index.css",
+      "change": "Tailwind source detection limited to src only; declarations unchanged"
+    },
+    {
+      "file": "src/utils/preferences.ts",
+      "unchanged": true
+    },
+    {
+      "file": "src/i18n/locales/ar/translation.json",
+      "unchanged": true
+    },
+    {
+      "file": "src/i18n/locales/en/translation.json",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/assistant/AssistantPreview.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/layout/Footer.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/layout/Header.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/ui/Brand.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/ui/Foundations.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/ui/LanguageSelector.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/ui/LearningCards.tsx",
+      "unchanged": true
+    },
+    {
+      "file": "src/components/ui/PathwayArt.tsx",
+      "unchanged": true
+    }
+  ],
+  "lockfileUnchanged": true,
+  "knowledgeNotInBuild": true,
+  "builtFiles": 41
+}

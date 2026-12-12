@@ -1,0 +1,51 @@
+{
+  "result": "PASS",
+  "routes": [
+    {
+      "route": "/knowledge/datasets/incoming/quran-uthmani.txt",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/quran-data.xml",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/quranenc-en-list.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/english_rwwad.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/english-rwwad-1.0.21.falah.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/registry/notices/tanzil-uthmani-1.1-original-notice.txt",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/raw/README.md",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/falah.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/registry-generations/quran-02-2/sources.json",
+      "status": 403,
+      "contentLeaked": false
+    }
+  ],
+  "knowledgeNotInBuild": true
+}

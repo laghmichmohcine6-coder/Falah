@@ -1,0 +1,376 @@
+[
+  {
+    "id": "quran",
+    "labels": {
+      "en": "Quran",
+      "ar": "القرآن"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about quran.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول القرآن."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Quran"],
+      "ar": ["القرآن"]
+    }
+  },
+  {
+    "id": "hadith",
+    "labels": {
+      "en": "Hadith",
+      "ar": "الحديث"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about hadith.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الحديث."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Hadith"],
+      "ar": ["الحديث"]
+    }
+  },
+  {
+    "id": "faith",
+    "labels": {
+      "en": "Foundations of faith",
+      "ar": "أصول الإيمان"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about foundations of faith.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول أصول الإيمان."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Foundations of faith"],
+      "ar": ["أصول الإيمان"]
+    }
+  },
+  {
+    "id": "worship",
+    "labels": {
+      "en": "Worship",
+      "ar": "العبادة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about worship.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول العبادة."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Worship"],
+      "ar": ["العبادة"]
+    }
+  },
+  {
+    "id": "salah",
+    "labels": {
+      "en": "Salah",
+      "ar": "الصلاة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about salah.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الصلاة."
+    },
+    "parent": "worship",
+    "related": [],
+    "aliases": {
+      "en": ["Salah"],
+      "ar": ["الصلاة"]
+    }
+  },
+  {
+    "id": "purification",
+    "labels": {
+      "en": "Purification",
+      "ar": "الطهارة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about purification.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الطهارة."
+    },
+    "parent": "worship",
+    "related": [],
+    "aliases": {
+      "en": ["Purification"],
+      "ar": ["الطهارة"]
+    }
+  },
+  {
+    "id": "fasting",
+    "labels": {
+      "en": "Fasting",
+      "ar": "الصيام"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about fasting.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الصيام."
+    },
+    "parent": "worship",
+    "related": [],
+    "aliases": {
+      "en": ["Fasting"],
+      "ar": ["الصيام"]
+    }
+  },
+  {
+    "id": "zakat",
+    "labels": {
+      "en": "Zakat",
+      "ar": "الزكاة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about zakat.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الزكاة."
+    },
+    "parent": "worship",
+    "related": [],
+    "aliases": {
+      "en": ["Zakat"],
+      "ar": ["الزكاة"]
+    }
+  },
+  {
+    "id": "hajj",
+    "labels": {
+      "en": "Hajj",
+      "ar": "الحج"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about hajj.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الحج."
+    },
+    "parent": "worship",
+    "related": [],
+    "aliases": {
+      "en": ["Hajj"],
+      "ar": ["الحج"]
+    }
+  },
+  {
+    "id": "repentance",
+    "labels": {
+      "en": "Repentance",
+      "ar": "التوبة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about repentance.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول التوبة."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Repentance"],
+      "ar": ["التوبة"]
+    }
+  },
+  {
+    "id": "supplication",
+    "labels": {
+      "en": "Supplication",
+      "ar": "الدعاء"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about supplication.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الدعاء."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Supplication"],
+      "ar": ["الدعاء"]
+    }
+  },
+  {
+    "id": "remembrance",
+    "labels": {
+      "en": "Remembrance",
+      "ar": "الذكر"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about remembrance.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الذكر."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Remembrance"],
+      "ar": ["الذكر"]
+    }
+  },
+  {
+    "id": "character",
+    "labels": {
+      "en": "Character",
+      "ar": "الأخلاق"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about character.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الأخلاق."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Character"],
+      "ar": ["الأخلاق"]
+    }
+  },
+  {
+    "id": "mercy",
+    "labels": {
+      "en": "Mercy",
+      "ar": "الرحمة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about mercy.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الرحمة."
+    },
+    "parent": "character",
+    "related": [],
+    "aliases": {
+      "en": ["Mercy"],
+      "ar": ["الرحمة"]
+    }
+  },
+  {
+    "id": "patience",
+    "labels": {
+      "en": "Patience",
+      "ar": "الصبر"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about patience.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الصبر."
+    },
+    "parent": "character",
+    "related": [],
+    "aliases": {
+      "en": ["Patience"],
+      "ar": ["الصبر"]
+    }
+  },
+  {
+    "id": "gratitude",
+    "labels": {
+      "en": "Gratitude",
+      "ar": "الشكر"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about gratitude.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الشكر."
+    },
+    "parent": "character",
+    "related": [],
+    "aliases": {
+      "en": ["Gratitude"],
+      "ar": ["الشكر"]
+    }
+  },
+  {
+    "id": "family",
+    "labels": {
+      "en": "Family",
+      "ar": "الأسرة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about family.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الأسرة."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Family"],
+      "ar": ["الأسرة"]
+    }
+  },
+  {
+    "id": "helping-others",
+    "labels": {
+      "en": "Helping others",
+      "ar": "نفع الآخرين"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about helping others.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول نفع الآخرين."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Helping others"],
+      "ar": ["نفع الآخرين"]
+    }
+  },
+  {
+    "id": "seeking-knowledge",
+    "labels": {
+      "en": "Seeking knowledge",
+      "ar": "طلب العلم"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about seeking knowledge.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول طلب العلم."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Seeking knowledge"],
+      "ar": ["طلب العلم"]
+    }
+  },
+  {
+    "id": "lawful-livelihood",
+    "labels": {
+      "en": "Lawful livelihood",
+      "ar": "الرزق الحلال"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about lawful livelihood.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الرزق الحلال."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Lawful livelihood"],
+      "ar": ["الرزق الحلال"]
+    }
+  },
+  {
+    "id": "personal-development",
+    "labels": {
+      "en": "Personal development",
+      "ar": "تطوير الذات"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about personal development.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول تطوير الذات."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Personal development"],
+      "ar": ["تطوير الذات"]
+    }
+  },
+  {
+    "id": "hope",
+    "labels": {
+      "en": "Hope and spiritual comfort",
+      "ar": "الأمل والطمأنينة"
+    },
+    "descriptions": {
+      "en": "Editorial navigation for learning resources about hope and spiritual comfort.",
+      "ar": "تصنيف تنقّل تحريري لمواد تعليمية حول الأمل والطمأنينة."
+    },
+    "parent": null,
+    "related": [],
+    "aliases": {
+      "en": ["Hope and spiritual comfort"],
+      "ar": ["الأمل والطمأنينة"]
+    }
+  }
+]

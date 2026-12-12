@@ -1,0 +1,82 @@
+{
+  "id": "hadeethenc",
+  "title": "HadeethEnc official bilingual hadith and explanations",
+  "arabicTitle": "موسوعة الأحاديث النبوية وترجماتها",
+  "institution": "HadeethEnc.com",
+  "author": null,
+  "publisher": null,
+  "edition": null,
+  "language": ["ar", "en"],
+  "category": "hadith",
+  "officialWebsite": "https://hadeethenc.com/",
+  "datasetLocation": "https://hadeethenc.com/en/home",
+  "licenseIdentifier": null,
+  "licenseUrl": "https://hadeethenc.com/en/home",
+  "attribution": "Candidate only: identify the selected publisher and source HadeethEnc.com, retain exact version and notices. Publisher/translator/version not yet established.",
+  "permissions": {
+    "storage": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    },
+    "redistribution": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    },
+    "modification": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    },
+    "normalization": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    },
+    "retrieval": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    },
+    "ai": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    },
+    "training": {
+      "status": "UNKNOWN",
+      "evidenceIds": [],
+      "conditions": [
+        "Exact acquired edition, applicable content scope, required credits and intended operation remain to be verified."
+      ]
+    }
+  },
+  "dateChecked": "2026-11-27",
+  "datasetVersion": null,
+  "provenance": "Official homepage, terms, about page and linked developer documentation inspected; linked Arabic/English SQLite downloads returned HTTP 429. No corpus acquired or schema/version inferred.",
+  "state": "LICENSE_PENDING",
+  "reviews": {},
+  "reviewNotes": [
+    "Observation only; no appointed legal or scholarly decision."
+  ],
+  "limitations": [
+    "No original artifacts; no verified publisher, translator, dataset version, grading authority or source-specific adapter.",
+    "Do not extend Tanzil local authorization to this source."
+  ],
+  "evidenceIds": [],
+  "artifacts": [],
+  "synthetic": false
+}

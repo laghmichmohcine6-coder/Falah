@@ -1,0 +1,22 @@
+{
+  "infrastructure": "PASS",
+  "counts": {
+    "sources": 11,
+    "records": 0,
+    "surah": 0,
+    "ayah": 0,
+    "translation": 0,
+    "hadith": 0,
+    "tafsir": 0,
+    "education": 0,
+    "published": 0,
+    "synthetic": 0
+  },
+  "datasetReadiness": "BLOCKED",
+  "scholarlyReview": "NOT TESTED",
+  "publicPublication": "BLOCKED",
+  "retrievalInfrastructure": "PASS",
+  "eligibleCorpus": 0,
+  "liveAI": "Not implemented",
+  "phase03": "Not started"
+}

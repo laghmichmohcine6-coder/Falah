@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-26",
+  "phase": "02.1",
+  "infrastructureChecks": "PASS",
+  "corpusAcquisition": "BLOCKED",
+  "realCorpusFiles": 0,
+  "realImportedRecords": 0,
+  "sourceDossiers": 11,
+  "assignedReviewers": 0,
+  "automatedTests": {
+    "vitest": 28,
+    "startup": 7,
+    "contrast": 77,
+    "knowledge": 60,
+    "total": 172,
+    "failed": 0
+  },
+  "productionBuild": "PASS",
+  "productionSmoke": {
+    "passed": 4,
+    "failed": 0
+  },
+  "typecheck": "PASS",
+  "lint": "PASS",
+  "content": "PASS",
+  "translations": 220,
+  "powershellSyntax": "PASS",
+  "realQuranIntegrity": "NOT TESTED",
+  "realTranslationAlignment": "NOT TESTED",
+  "freshAudit": "BLOCKED",
+  "publicPublication": "BLOCKED",
+  "aiRetrieval": "BLOCKED",
+  "networkEvidence": "knowledge/reports/phase-02.1-network.json",
+  "report": "docs/PHASE_02_1_ACQUISITION_REPORT.md"
+}

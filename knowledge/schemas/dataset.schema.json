@@ -1,0 +1,1508 @@
+{
+  "type": "object",
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+      "maxLength": 160
+    },
+    "datasetVersion": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+      "maxLength": 64
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {
+            "$ref": "#/$defs/surah"
+          },
+          {
+            "$ref": "#/$defs/ayah"
+          },
+          {
+            "$ref": "#/$defs/translation"
+          },
+          {
+            "$ref": "#/$defs/hadith"
+          },
+          {
+            "$ref": "#/$defs/tafsir"
+          },
+          {
+            "$ref": "#/$defs/education"
+          }
+        ]
+      },
+      "minItems": 1,
+      "maxItems": 25000
+    },
+    "hadithCategories": {
+      "type": "array",
+      "maxItems": 10000,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "parentId": {
+            "oneOf": [
+              {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                "maxLength": 160
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "language": {
+            "type": "string",
+            "enum": ["ar", "en"]
+          },
+          "exactTitle": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "sourceId": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "datasetVersion": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+            "maxLength": 64
+          },
+          "sourceUrl": {
+            "type": "string",
+            "format": "uri",
+            "maxLength": 4096
+          }
+        },
+        "required": [
+          "id",
+          "parentId",
+          "language",
+          "exactTitle",
+          "sourceId",
+          "datasetVersion",
+          "sourceUrl"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "sourceId",
+    "datasetVersion",
+    "synthetic",
+    "records"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:falah:knowledge:dataset:1",
+  "$defs": {
+    "surah": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "language": {
+          "type": "string",
+          "enum": ["ar", "en"]
+        },
+        "canonicalSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "maxLength": 64
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "kind": {
+          "const": "surah"
+        },
+        "surahNumber": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "arabicName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "transliteration": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "englishName": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "ayahCount": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "numbering": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "datasetVersion",
+        "version",
+        "language",
+        "canonicalSha256",
+        "topics",
+        "citations",
+        "kind",
+        "surahNumber",
+        "arabicName",
+        "transliteration",
+        "englishName",
+        "ayahCount",
+        "numbering"
+      ],
+      "additionalProperties": false
+    },
+    "ayah": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "language": {
+          "type": "string",
+          "enum": ["ar", "en"]
+        },
+        "canonicalSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "maxLength": 64
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "kind": {
+          "const": "ayah"
+        },
+        "surahNumber": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "ayahNumber": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "exactArabicText": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 262144
+        },
+        "script": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "numbering": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "datasetVersion",
+        "version",
+        "language",
+        "canonicalSha256",
+        "topics",
+        "citations",
+        "kind",
+        "surahNumber",
+        "ayahNumber",
+        "exactArabicText",
+        "script",
+        "numbering"
+      ],
+      "additionalProperties": false
+    },
+    "translation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "language": {
+          "type": "string",
+          "enum": ["ar", "en"]
+        },
+        "canonicalSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "maxLength": 64
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "kind": {
+          "const": "translation"
+        },
+        "ayahId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "ayahVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "translatedText": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 262144
+        },
+        "translator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "licenseIdentifier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "footnotes": {
+          "type": "string",
+          "maxLength": 262144
+        },
+        "sourceReference": {
+          "type": "object",
+          "properties": {
+            "key": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "recordId": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "surahNumber": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 114
+            },
+            "ayahNumber": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 286
+            },
+            "rawDatasetSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$",
+              "maxLength": 64
+            },
+            "metadataSha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$",
+              "maxLength": 64
+            }
+          },
+          "required": [
+            "key",
+            "recordId",
+            "surahNumber",
+            "ayahNumber",
+            "rawDatasetSha256",
+            "metadataSha256"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "datasetVersion",
+        "version",
+        "language",
+        "canonicalSha256",
+        "topics",
+        "citations",
+        "kind",
+        "ayahId",
+        "ayahVersion",
+        "translatedText",
+        "translator",
+        "edition",
+        "licenseIdentifier"
+      ],
+      "additionalProperties": false
+    },
+    "hadith": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "language": {
+          "type": "string",
+          "enum": ["ar", "en"]
+        },
+        "canonicalSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "maxLength": 64
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "kind": {
+          "const": "hadith"
+        },
+        "collection": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "book": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "chapter": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "sourceNumber": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "alternativeReferences": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "scheme": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "reference": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "sourceId": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                "maxLength": 160
+              }
+            },
+            "required": ["scheme", "reference", "sourceId"],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 100
+        },
+        "arabicText": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 262144
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "englishTranslation": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 262144
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "narrator": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "edition": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "gradings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "grade": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "authority": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4096
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "sourceId": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                "maxLength": 160
+              },
+              "reference": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4096
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "notes": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4096
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "language": {
+                "type": "string",
+                "enum": ["ar", "en"]
+              },
+              "classification": {
+                "type": "string",
+                "enum": [
+                  "sahih",
+                  "hasan",
+                  "weak",
+                  "fabricated",
+                  "disputed",
+                  "other",
+                  "unspecified"
+                ]
+              },
+              "classificationReference": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4096
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": [
+              "grade",
+              "authority",
+              "sourceId",
+              "reference",
+              "notes"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0,
+          "maxItems": 100
+        },
+        "sourceContent": {
+          "type": "object",
+          "properties": {
+            "namespace": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "providerId": {
+              "type": "string",
+              "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+              "maxLength": 160
+            },
+            "sourceUrl": {
+              "type": "string",
+              "format": "uri",
+              "maxLength": 4096
+            },
+            "originalHadith": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "recordId": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                      "maxLength": 160
+                    },
+                    "version": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+                      "maxLength": 64
+                    }
+                  },
+                  "required": ["recordId", "version"],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "translator": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "publisher": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "attribution": {
+              "oneOf": [
+                {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4096
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "explanation": {
+              "oneOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "exactText": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 262144
+                    },
+                    "authority": {
+                      "oneOf": [
+                        {
+                          "type": "string",
+                          "minLength": 1,
+                          "maxLength": 4096
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    },
+                    "sourceUrl": {
+                      "type": "string",
+                      "format": "uri",
+                      "maxLength": 4096
+                    }
+                  },
+                  "required": ["exactText", "authority", "sourceUrl"],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "benefits": {
+              "type": "array",
+              "maxItems": 1000,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "ordinal": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 1000
+                  },
+                  "exactText": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 262144
+                  },
+                  "sourceUrl": {
+                    "type": "string",
+                    "format": "uri",
+                    "maxLength": 4096
+                  }
+                },
+                "required": ["ordinal", "exactText", "sourceUrl"],
+                "additionalProperties": false
+              }
+            },
+            "categoryIds": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                "maxLength": 160
+              },
+              "maxItems": 1000,
+              "uniqueItems": true
+            },
+            "relatedReferences": {
+              "type": "array",
+              "maxItems": 1000,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "providerId": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  "sourceUrl": {
+                    "type": "string",
+                    "format": "uri",
+                    "maxLength": 4096
+                  }
+                },
+                "required": ["providerId", "sourceUrl"],
+                "additionalProperties": false
+              }
+            },
+            "providerFields": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "title": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "title_clean": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "hadeeth": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "hadeeth_clean": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "explanation": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "explanation_clean": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "hints": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "words_meanings": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "grade": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "attribution": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "reference": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "tarteeb": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "version": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "current": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "hadeeth_ar": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                },
+                "ar_version": {
+                  "type": ["string", "integer", "null"],
+                  "maxLength": 262144
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "namespace",
+            "providerId",
+            "sourceUrl",
+            "originalHadith",
+            "translator",
+            "publisher",
+            "attribution",
+            "explanation",
+            "benefits",
+            "categoryIds",
+            "relatedReferences"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "datasetVersion",
+        "version",
+        "language",
+        "canonicalSha256",
+        "topics",
+        "citations",
+        "kind",
+        "collection",
+        "book",
+        "chapter",
+        "sourceNumber",
+        "alternativeReferences",
+        "arabicText",
+        "englishTranslation",
+        "narrator",
+        "edition",
+        "gradings"
+      ],
+      "additionalProperties": false
+    },
+    "tafsir": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "language": {
+          "type": "string",
+          "enum": ["ar", "en"]
+        },
+        "canonicalSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "maxLength": 64
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "kind": {
+          "const": "tafsir"
+        },
+        "startAyahId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "startAyahVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "endAyahId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "endAyahVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "workTitle": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "publisher": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "edition": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "originalExcerpt": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 262144
+        },
+        "pageReference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "licenseIdentifier": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "editorialNotes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "minItems": 0,
+          "maxItems": 100
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "datasetVersion",
+        "version",
+        "language",
+        "canonicalSha256",
+        "topics",
+        "citations",
+        "kind",
+        "startAyahId",
+        "startAyahVersion",
+        "endAyahId",
+        "endAyahVersion",
+        "workTitle",
+        "author",
+        "publisher",
+        "edition",
+        "originalExcerpt",
+        "pageReference",
+        "licenseIdentifier",
+        "editorialNotes"
+      ],
+      "additionalProperties": false
+    },
+    "education": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "version": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "language": {
+          "type": "string",
+          "enum": ["ar", "en"]
+        },
+        "canonicalSha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$",
+          "maxLength": 64
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "citations": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "kind": {
+          "const": "education"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "category": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "audience": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "non-muslim",
+              "new-muslim",
+              "beginning",
+              "returning",
+              "general"
+            ]
+          },
+          "minItems": 1,
+          "maxItems": 5,
+          "uniqueItems": true
+        },
+        "difficulty": {
+          "type": "string",
+          "enum": ["introductory", "intermediate", "advanced"]
+        },
+        "summary": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "mainContent": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 262144
+        },
+        "learningObjectives": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4096
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "relatedQuran": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "relatedHadith": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4096
+        },
+        "reviewer": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4096
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "reviewDate": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "revisionHistory": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "version": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+                "maxLength": 64
+              },
+              "date": {
+                "type": "string",
+                "format": "date"
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              "previousRecordId": {
+                "oneOf": [
+                  {
+                    "type": "string",
+                    "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+                    "maxLength": 160
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              }
+            },
+            "required": ["version", "date", "reason", "previousRecordId"],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 100
+        },
+        "relatedContent": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+            "maxLength": 160
+          },
+          "minItems": 0,
+          "maxItems": 100,
+          "uniqueItems": true
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "datasetVersion",
+        "version",
+        "language",
+        "canonicalSha256",
+        "topics",
+        "citations",
+        "kind",
+        "title",
+        "category",
+        "audience",
+        "difficulty",
+        "summary",
+        "mainContent",
+        "learningObjectives",
+        "relatedQuran",
+        "relatedHadith",
+        "author",
+        "reviewer",
+        "reviewDate",
+        "revisionHistory",
+        "relatedContent"
+      ],
+      "additionalProperties": false
+    },
+    "citation": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "kind": {
+          "type": "string",
+          "enum": [
+            "surah",
+            "ayah",
+            "translation",
+            "hadith",
+            "tafsir",
+            "education"
+          ]
+        },
+        "sourceId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "datasetVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "recordId": {
+          "type": "string",
+          "pattern": "^[a-z0-9][a-z0-9._:-]{0,159}$",
+          "maxLength": 160
+        },
+        "recordVersion": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,63}$",
+          "maxLength": 64
+        },
+        "locator": {
+          "type": "object",
+          "additionalProperties": {
+            "oneOf": [
+              {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 4096
+              },
+              {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 1000000
+              }
+            ]
+          }
+        },
+        "exactExcerpt": {
+          "oneOf": [
+            {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 262144
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "component": {
+          "type": "string",
+          "enum": ["hadith", "translation", "explanation", "benefit"]
+        },
+        "benefitOrdinal": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        }
+      },
+      "required": [
+        "id",
+        "kind",
+        "sourceId",
+        "datasetVersion",
+        "recordId",
+        "recordVersion",
+        "locator",
+        "exactExcerpt"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

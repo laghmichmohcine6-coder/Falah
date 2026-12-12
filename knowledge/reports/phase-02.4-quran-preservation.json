@@ -1,0 +1,9 @@
+{
+  "result": "PASS",
+  "file": ".local/knowledge/local-development/tanzil-1-1/knowledge.sqlite",
+  "bytes": 18235392,
+  "mtimeMs": 1795733562456.3076,
+  "sha256": "1588c7e16843b7deada452f824253ae6d6c902accb7140e42c73fb783f388c53",
+  "bytesAndTimestampUnchanged": true,
+  "openedForSql": false
+}

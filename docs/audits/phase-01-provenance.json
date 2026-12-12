@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-26",
+  "founderAudit": {
+    "status": "REPORTED PASS",
+    "result": "found 0 vulnerabilities",
+    "source": "Founder Phase 01.2 message after manual npm install and npm audit; not independently reproduced by the agent"
+  },
+  "independentAudit": {
+    "status": "BLOCKED",
+    "command": "npm.cmd audit --json --fetch-retries=0 --fetch-timeout=15000",
+    "exitCode": 1,
+    "evidence": "phase-01-audit.json",
+    "reason": "npm registry bulk-advisories endpoint request blocked in the agent session"
+  },
+  "verifiedInstalledAndLockedVersions": {
+    "i18next": "26.3.4",
+    "react-i18next": "16.6.6",
+    "vitest": "4.1.12",
+    "@vitest/mocker": "4.1.12",
+    "eslint": "10.15.0",
+    "@eslint/js": "10.0.1",
+    "vite": "7.3.8",
+    "typescript": "5.9.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "esbuild": "0.28.2",
+    "typescript-eslint": "8.74.0"
+  },
+  "dependencyTree": {
+    "command": "npm.cmd ls --all --json",
+    "exitCode": 0,
+    "problems": [],
+    "tinypoolRecordsInLockfile": 0
+  },
+  "qualification": "A clean audit is not a guarantee of complete application security."
+}

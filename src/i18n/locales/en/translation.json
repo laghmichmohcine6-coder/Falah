@@ -1,0 +1,338 @@
+{
+  "brand": {
+    "name": "FALAH",
+    "tagline": "Beneficial knowledge. Meaningful action. Lasting impact.",
+    "mission": "An independent, free platform for beneficial knowledge and a life of purpose."
+  },
+  "nav": {
+    "home": "Home",
+    "discover": "Discover Islam",
+    "learn": "Learn",
+    "life": "Daily Life",
+    "assistant": "Knowledge Assistant",
+    "about": "About",
+    "menu": "Open navigation",
+    "close": "Close navigation",
+    "main": "Main navigation",
+    "footer": "Footer navigation",
+    "skip": "Skip to content",
+    "language": "Choose language",
+    "dark": "Switch to dark theme",
+    "light": "Switch to light theme"
+  },
+  "hero": {
+    "eyebrow": "Knowledge with purpose. A journey for everyone.",
+    "title": "A journey toward success in this life and the Hereafter.",
+    "description": "A free platform to discover Islam, gain beneficial knowledge, improve yourself, and bring meaningful guidance into everyday life.",
+    "primary": "Begin your journey",
+    "secondary": "Discover Islam",
+    "note": "Free to explore. Open to everyone.",
+    "visual": "A quiet path. A meaningful beginning.",
+    "visualNote": "An abstract study of light, space, and possibility."
+  },
+  "journey": {
+    "eyebrow": "Your starting point",
+    "title": "How can we help you today?",
+    "description": "Wherever you are in life, there is a place to begin. Take a step that feels right for you.",
+    "planned": "All learning pathways are planned for future releases.",
+    "discover": "Discover Islam",
+    "new-muslims": "I am a new Muslim",
+    "salah": "Learn Salah",
+    "quran": "Learn the Quran",
+    "self-improvement": "Return to Allah",
+    "character": "Improve my character",
+    "hope": "Find hope in difficult times",
+    "beneficial-knowledge": "Learn useful skills",
+    "helping-others": "Help others",
+    "preview": "Explore the plan"
+  },
+  "modules": {
+    "discover-islam": {
+      "title": "Discover Islam",
+      "description": "A respectful introduction to Islam for people from different backgrounds.",
+      "detail": "A planned introduction to core beliefs, worship, and everyday questions, with clear references and room to learn at your own pace."
+    },
+    "new-muslims": {
+      "title": "New Muslim Journey",
+      "description": "A gentle, structured educational pathway for new Muslims.",
+      "detail": "A planned starting point for learning the foundations, building confidence, and finding appropriate human guidance without pressure or overwhelm."
+    },
+    "salah": {
+      "title": "Salah",
+      "description": "Learn purification, prayer, and consistency through reviewed educational material.",
+      "detail": "Planned accessible lessons on purification and prayer. Demonstrations and explanations will require qualified review, including responsible treatment of documented differences."
+    },
+    "quran": {
+      "title": "Quran",
+      "description": "Reading, learning, understanding, and memorization through reliable sources.",
+      "detail": "A planned reading and learning space. Exact source text, translations, and explanations will remain distinct, with edition details and verified permissions."
+    },
+    "self-improvement": {
+      "title": "Self-Improvement",
+      "description": "Repentance, personal growth, and moving away from harmful habits and content.",
+      "detail": "Planned supportive education about repentance and practical change, without shame, hidden profiling, public rankings, or promises of spiritual outcomes."
+    },
+    "lawful-livelihood": {
+      "title": "Lawful Livelihood",
+      "description": "Useful skills, employment preparation, and responsible guidance about lawful income.",
+      "detail": "Planned practical learning for employment and responsible work. Personal religious or financial questions will require appropriate qualified guidance."
+    },
+    "character": {
+      "title": "Character and Kindness",
+      "description": "Respect for parents, honesty, responsibility, compassion, and good conduct.",
+      "detail": "Planned learning about relationships and daily conduct, grounded in reviewed sources and respect for human dignity."
+    },
+    "hope": {
+      "title": "Hope and Spiritual Comfort",
+      "description": "Supportive education and practical guidance during difficult life circumstances.",
+      "detail": "Planned compassionate learning and practical support signposting. This module is not a replacement for professional medical or mental health support."
+    },
+    "beneficial-knowledge": {
+      "title": "Beneficial Knowledge",
+      "description": "Free educational resources and practical learning opportunities.",
+      "detail": "Planned resources to build useful skills and understanding. Learning should support your life beyond the screen."
+    },
+    "helping-others": {
+      "title": "Helping Others",
+      "description": "Benefit others through your knowledge, skills, time, and kindness.",
+      "detail": "Planned ideas for sharing useful knowledge and offering practical help respectfully. No fundraising, public devotion scores, or social competition."
+    },
+    "knowledge-assistant": {
+      "title": "FALAH Knowledge Assistant",
+      "description": "A future educational assistant grounded in traceable, reviewed sources.",
+      "detail": "Planned bilingual source retrieval, authenticity metadata, validated citations, clarification, and abstention when evidence is insufficient. Sensitive personal rulings will be referred to qualified scholars."
+    }
+  },
+  "explore": {
+    "eyebrow": "A considered foundation",
+    "title": "One purpose. Many paths to benefit.",
+    "description": "A first look at the learning spaces we hope to build, carefully and responsibly.",
+    "status": "Planned",
+    "preview": "Module preview",
+    "note": "These are previews of our direction, not available courses or services."
+  },
+  "action": {
+    "eyebrow": "Beyond the screen",
+    "title": "From knowledge to action.",
+    "description": "What we learn matters most when it shapes how we live. A small, sincere action can be a meaningful beginning.",
+    "steps": [
+      {
+        "title": "Learn",
+        "text": "Seek understanding with care and reliable sources."
+      },
+      {
+        "title": "Act",
+        "text": "Bring what you learn into the choices of everyday life."
+      },
+      {
+        "title": "Stay consistent",
+        "text": "Take steady, manageable steps at your own pace."
+      },
+      {
+        "title": "Benefit others",
+        "text": "Let knowledge become kindness, service, and shared good."
+      }
+    ],
+    "closing": "A little more purpose in life. A little less time on a screen."
+  },
+  "assistant": {
+    "eyebrow": "Knowledge, with responsibility",
+    "title": "Clarity begins with a reliable source.",
+    "description": "Meet the future FALAH Knowledge Assistant: designed to help you find and understand reviewed Islamic educational references.",
+    "coming": "Coming in a future release.",
+    "disclaimer": "Educational assistance, not a replacement for qualified scholars.",
+    "preview": "Concept preview · No live AI",
+    "source": "Sources before answers",
+    "sourceText": "Traceable references. Clear boundaries. Room to say “I don’t know.”",
+    "features": [
+      "English and Arabic questions",
+      "Verified sources and direct citations",
+      "Clarification when a question is unclear",
+      "Referral for personal religious rulings"
+    ],
+    "link": "Read the assistant plan",
+    "capabilitiesTitle": "Planned capabilities",
+    "boundary": "An educational guide, never an independent religious authority or digital Mufti.",
+    "capabilities": [
+      "Understand questions in English and Arabic.",
+      "Search a verified, versioned knowledge base.",
+      "Retrieve exact Quran passages from validated records.",
+      "Retrieve Hadith with attributed authenticity metadata.",
+      "Retrieve Tafsir and reviewed educational references.",
+      "Compare relevant sources with their context and documented differences.",
+      "Provide validated citations and direct source links.",
+      "Ask for clarification when a question is ambiguous.",
+      "Acknowledge insufficient evidence and abstain rather than guess.",
+      "Explain documented scholarly differences responsibly.",
+      "Refer personal or sensitive religious rulings to qualified scholars.",
+      "Refuse to fabricate information or religious evidence."
+    ]
+  },
+  "purpose": {
+    "eyebrow": "Our purpose",
+    "title": "Built to benefit, not to profit.",
+    "description": "FALAH is a free, independent educational project. We are learners too, working toward a thoughtful place for knowledge that helps people in their religious and worldly lives.",
+    "principles": [
+      {
+        "title": "Knowledge, freely accessible",
+        "text": "No advertisements. No paid access to essential knowledge. No commercial exploitation."
+      },
+      {
+        "title": "Care for truth and dignity",
+        "text": "Source-driven education, respectful differences, and a commitment to acknowledging and correcting mistakes."
+      },
+      {
+        "title": "Your life comes first",
+        "text": "Privacy-conscious by design. No worship rankings, hidden profiles, or pressure to keep scrolling."
+      },
+      {
+        "title": "A responsibility that lasts",
+        "text": "Clear documentation and sustainable maintenance, so the purpose can continue beyond any one person."
+      }
+    ],
+    "link": "About FALAH"
+  },
+  "invitation": {
+    "eyebrow": "Begin with intention",
+    "title": "Every meaningful journey begins with a step.",
+    "description": "You do not need to have everything figured out. Start with curiosity, and take the next step at your own pace.",
+    "button": "Find your starting point"
+  },
+  "supplication": {
+    "label": "A personal supplication",
+    "text": "O Allah, forgive us and our parents, accept this work from us, and make it beneficial knowledge and a lasting reward."
+  },
+  "footer": {
+    "mission": "Beneficial knowledge. Meaningful action. Lasting impact.",
+    "explore": "Explore",
+    "principles": "Content principles",
+    "privacy": "Privacy",
+    "accessibility": "Accessibility",
+    "contact": "Feedback & contact",
+    "contactStatus": "Contact and feedback channels are planned; none are configured yet.",
+    "independent": "Free. Independent. Advertisement-free.",
+    "phase": "Foundation release · Learning modules are planned."
+  },
+  "preview": {
+    "eyebrow": "A future learning space",
+    "status": "Planned for a future release",
+    "title": "A thoughtful beginning takes care.",
+    "description": "This page introduces the planned direction. Lessons, tools, and services are not available yet. Religious educational material will require source verification, rights review, and qualified scholarly review before publication.",
+    "next": "What needs to happen first",
+    "gates": [
+      "Verify sources, editions, and usage permissions.",
+      "Arrange qualified human review and corrections.",
+      "Test accessibility, accuracy, and privacy before release."
+    ],
+    "home": "Return home",
+    "browse": "Explore other pathways"
+  },
+  "info": {
+    "about": {
+      "title": "About FALAH",
+      "intro": "FALAH exists to benefit people in their religious and worldly lives.",
+      "paragraphs": [
+        "This is a free, independent Islamic educational and human-benefit project, open to people of every background. It is not a commercial startup or a claim of registered charitable status.",
+        "The founder is a learner and beneficiary, not a religious authority. The hope is that this work becomes ongoing charity and lasting beneficial knowledge; acceptance and reward belong to Allah alone.",
+        "Phase 01 provides the project foundation and module previews. No scholars, institutional partners, or approved religious knowledge base are claimed. Our commitment is to careful review, correction, accessibility, and sustainable maintenance."
+      ]
+    },
+    "principles": {
+      "title": "Content principles",
+      "intro": "Reliable knowledge deserves careful stewardship.",
+      "paragraphs": [
+        "Religious material must retain exact source text, clear references, edition information, permissions, and qualified review. Translations and explanations must be clearly distinguished from source quotations.",
+        "We reject fabricated evidence, sectarian hostility, insults against other communities, fearmongering, and unsupported interpretations of contemporary events as signs of the Day of Judgment.",
+        "FALAH does not issue personal religious rulings. Future AI assistance must clarify ambiguity, cite validated sources, acknowledge uncertainty, and refer sensitive rulings to qualified scholars. Human review is required before deployment.",
+        "We do not host unmoderated religious content, public comments, personal fundraising, worship leaderboards, advertisements, or engagement-based monetization. A correction process must be established before educational content is released."
+      ]
+    },
+    "privacy": {
+      "title": "Privacy information",
+      "intro": "A quiet space, without a hidden profile.",
+      "paragraphs": [
+        "Phase 01 uses no accounts, analytics, advertising, cookies, tracking pixels, or server-side database. Your pathway choices are not stored or used to infer religious or psychological characteristics.",
+        "Only your selected language and theme are stored in this browser using local storage. You can remove them through your browser’s site-data settings. If storage is blocked, the site still works for the current visit.",
+        "Fonts, artwork, and application files are served locally. The application makes no requests to AI providers or religious APIs. A future hosting provider may process normal request logs; hosting and retention policies must be reviewed before public deployment.",
+        "No contact form is configured. Do not submit sensitive information. Future features require a separate privacy assessment and clear retention limits."
+      ]
+    },
+    "accessibility": {
+      "title": "Accessibility information",
+      "intro": "Access is part of the purpose.",
+      "paragraphs": [
+        "FALAH targets WCAG 2.2 AA through semantic structure, readable contrast, keyboard access, visible focus, responsive layouts, and English and Arabic support.",
+        "Use the skip link to reach the page content. The mobile navigation supports Escape and returns focus to its trigger. Language and theme controls have accessible names.",
+        "The site follows your reduced-motion preference. Browser zoom and larger text are supported. Decorative illustrations are hidden from assistive technology.",
+        "Automated checks cannot establish full conformance. Manual assistive-technology and native Arabic reader reviews remain necessary. A dedicated accessibility feedback channel is planned."
+      ]
+    },
+    "contact": {
+      "title": "Feedback and contact",
+      "intro": "A feedback channel is planned.",
+      "paragraphs": [
+        "No contact form, email address, or social account is configured for this foundation release. No message can be submitted through this website yet.",
+        "Before publishing educational content, FALAH must establish a monitored correction channel, reviewer responsibilities, and a clear response process. No contact details or institutional affiliations are implied."
+      ]
+    }
+  },
+  "notFound": {
+    "title": "This path is not here.",
+    "description": "The page may have moved, or the address may be incomplete. You can return to the beginning and choose another path.",
+    "home": "Return home"
+  },
+  "meta": {
+    "home": "FALAH — Beneficial knowledge. Meaningful action.",
+    "description": "A free, independent platform to discover Islam, gain beneficial knowledge, and bring meaningful guidance into everyday life.",
+    "preview": "Planned module preview",
+    "notFound": "Page not found"
+  },
+  "system": {
+    "breadcrumb": "Breadcrumb",
+    "care": "Our commitments"
+  },
+  "learningGroups": {
+    "foundations": "Understanding & worship",
+    "everyday": "Growth & everyday life",
+    "benefit": "Knowledge & shared benefit"
+  },
+  "chat": {
+    "welcome": "A thoughtful place to ask.",
+    "welcomeBody": "A future guide to learning, grounded in reviewed sources. Explore the design and the care behind it.",
+    "conversationLabel": "Conversation layout · Illustrative example only",
+    "userLabel": "Example question",
+    "assistantLabel": "Future assistant message · Layout preview",
+    "responsePlaceholder": "This space will hold an educational response, with context, clear limits, and reviewed references. No answer has been generated.",
+    "sourceTitle": "Source reference · Layout preview",
+    "sourceBody": "Future references will identify the work, edition, exact location, and review context. No source is cited in this preview.",
+    "questionsLabel": "Questions the future assistant could help explore · Not interactive",
+    "questions": [
+      "How can I learn to pray?",
+      "Where should I start learning about Islam?",
+      "What does Islam teach about patience?",
+      "How can I improve my character?",
+      "How can I build better daily habits?"
+    ],
+    "composerLabel": "Future message composer · Unavailable in this preview",
+    "composerPlaceholder": "Questions will be available in a future release.",
+    "sendDisabled": "Send unavailable · Design preview only",
+    "noCollection": "Design preview. No questions are collected or sent.",
+    "important": "Important information",
+    "statesLabel": "View future interface states · Design samples",
+    "statesNote": "Static design examples for future development. No retrieval, request, or error is happening.",
+    "states": {
+      "loading": {
+        "title": "Loading state · Design sample",
+        "body": "A future request will show clear progress while reviewed references are retrieved."
+      },
+      "error": {
+        "title": "Error state · Design sample",
+        "body": "If a request fails, the interface will explain the issue and offer a clear next step."
+      },
+      "evidence": {
+        "title": "Insufficient evidence · Design sample",
+        "body": "When reviewed sources do not support an answer, the assistant must acknowledge the limitation and suggest qualified human guidance."
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-26",
+  "attempts": [
+    {
+      "url": "https://tanzil.net/download/",
+      "status": "BLOCKED",
+      "error": "TypeError",
+      "code": "EACCES"
+    },
+    {
+      "url": "remaining acquisition requests",
+      "status": "NOT ATTEMPTED",
+      "reason": "Network permission denied; no alternate route attempted"
+    }
+  ]
+}

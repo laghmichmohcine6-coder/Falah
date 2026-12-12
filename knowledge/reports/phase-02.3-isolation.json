@@ -1,0 +1,82 @@
+{
+  "result": "PASS",
+  "baseUrl": "http://127.0.0.1:5177",
+  "routes": [
+    {
+      "route": "/knowledge/datasets/incoming/quran-uthmani.txt",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/quran-data.xml",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/quranenc-en-list.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/english_rwwad.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/incoming/english-rwwad-1.0.21.falah.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/registry/notices/tanzil-uthmani-1.1-original-notice.txt",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge/datasets/raw/README.md",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/falah.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/registry-generations/quran-02-2/sources.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/local-development/tanzil-1-1/knowledge.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/local-development/tanzil-1-1/founder-decision.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/.local/knowledge/local-development/tanzil-1-1/policy.json",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/kNowledge/datasets/incoming/quran-uthmani.txt",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/knowledge%2Fdatasets%2Fincoming%2Fquran-uthmani.txt",
+      "status": 403,
+      "contentLeaked": false
+    },
+    {
+      "route": "/@fs/D:/MOHCINE%20LAGHMICH/Falah/.local/knowledge/local-development/tanzil-1-1/knowledge.sqlite",
+      "status": 403,
+      "contentLeaked": false
+    }
+  ],
+  "knowledgeNotInBuild": true
+}

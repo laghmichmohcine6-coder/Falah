@@ -1,0 +1,21 @@
+-- Canonical subtype and reference data change only through a new immutable record version.
+CREATE TRIGGER immutable_quran_surahs_update BEFORE UPDATE ON quran_surahs BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_quran_surahs_delete BEFORE DELETE ON quran_surahs BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_quran_ayahs_update BEFORE UPDATE ON quran_ayahs BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_quran_ayahs_delete BEFORE DELETE ON quran_ayahs BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_translations_update BEFORE UPDATE ON translations BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_translations_delete BEFORE DELETE ON translations BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_hadith_update BEFORE UPDATE ON hadith BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_hadith_delete BEFORE DELETE ON hadith BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_hadith_gradings_update BEFORE UPDATE ON hadith_gradings BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_hadith_gradings_delete BEFORE DELETE ON hadith_gradings BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_tafsir_update BEFORE UPDATE ON tafsir BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_tafsir_delete BEFORE DELETE ON tafsir BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_educational_content_update BEFORE UPDATE ON educational_content BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_educational_content_delete BEFORE DELETE ON educational_content BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_citations_update BEFORE UPDATE ON citations BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_citations_delete BEFORE DELETE ON citations BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_record_topics_update BEFORE UPDATE ON record_topics BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_record_topics_delete BEFORE DELETE ON record_topics BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_imports_update BEFORE UPDATE ON imports BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;
+CREATE TRIGGER immutable_imports_delete BEFORE DELETE ON imports BEGIN SELECT RAISE(ABORT,'immutable source-derived data'); END;

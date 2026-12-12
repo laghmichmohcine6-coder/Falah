@@ -1,0 +1,764 @@
+[
+  {
+    "id": "tanzil-quran",
+    "title": "Tanzil Quran Text",
+    "arabicTitle": "نص القرآن — تنزيل",
+    "institution": "Tanzil Project",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar"],
+    "category": "quran",
+    "officialWebsite": "https://tanzil.net/",
+    "datasetLocation": "https://tanzil.net/download/",
+    "licenseIdentifier": "CC-BY-3.0",
+    "licenseUrl": "https://tanzil.net/docs/Text_License",
+    "attribution": "Tanzil Project — https://tanzil.net/; retain the complete notice supplied with the official file.",
+    "permissions": {
+      "storage": {
+        "status": "ALLOWED",
+        "evidenceIds": ["tanzil-quran-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      },
+      "redistribution": {
+        "status": "ALLOWED",
+        "evidenceIds": ["tanzil-quran-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      },
+      "modification": {
+        "status": "DENIED",
+        "evidenceIds": ["tanzil-quran-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": ["tanzil-quran-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": "1.1",
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official text terms identify CC BY 3.0 and allow verbatim copying with attribution, link and retained notice; changes are prohibited. Download page reports version 1.1. Direct local acquisition failed with EACCES. Normalization and AI scope are unresolved."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["tanzil-quran-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "quran-foundation",
+    "title": "Quran Foundation Content APIs",
+    "arabicTitle": "واجهات مؤسسة القرآن",
+    "institution": "Quran Foundation",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "quran",
+    "officialWebsite": "https://quran.com/",
+    "datasetLocation": "https://api-docs.quran.foundation/docs/api-reference/",
+    "licenseIdentifier": null,
+    "licenseUrl": "https://api-docs.quran.foundation/legal/developer-terms/",
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "DENIED",
+        "evidenceIds": ["quran-foundation-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      },
+      "modification": {
+        "status": "DENIED",
+        "evidenceIds": ["quran-foundation-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "DENIED",
+        "evidenceIds": ["quran-foundation-research-2026-11-26"],
+        "conditions": [
+          "Selected edition, retained notices and applicable terms require documented review."
+        ]
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Current developer terms distinguish in-application use from dataset redistribution, impose storage/sync restrictions, prohibit model training/development, and distinguish RAG subject to applicable storage/use restrictions. No credentials obtained. This portable offline corpus is not approved."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["quran-foundation-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "quranenc-translations",
+    "title": "QuranEnc translations of meanings",
+    "arabicTitle": "موسوعة ترجمات معاني القرآن",
+    "institution": "QuranEnc",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "translation",
+    "officialWebsite": "https://quranenc.com/",
+    "datasetLocation": "https://quranenc.com/en/home/api",
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Current API/conditions page returned HTTP 429. Earlier phase notes are historical, not current verification. Selected translation, translator, edition, storage, redistribution and machine-use terms remain unverified."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["quranenc-translations-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "king-fahd-complex",
+    "title": "King Fahd Glorious Quran Printing Complex publications",
+    "arabicTitle": "إصدارات مجمع الملك فهد لطباعة المصحف الشريف",
+    "institution": "King Fahd Glorious Quran Printing Complex",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "quran",
+    "officialWebsite": "https://qurancomplex.gov.sa/",
+    "datasetLocation": null,
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official portal describes Quran publications, translations, tafsir and digital tools. No selected digital-text distribution or edition-specific reuse/storage/AI grant established."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["king-fahd-complex-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "sunnah-com",
+    "title": "Sunnah.com hadith API",
+    "arabicTitle": "واجهة السنة للحديث",
+    "institution": "Sunnah.com",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "hadith",
+    "officialWebsite": "https://sunnah.com/",
+    "datasetLocation": "https://sunnah.stoplight.io/docs/api/",
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Developer page describes a keyed API covering part of checked data; offline dump is described as not yet available. Code repositories are not a content/translation/grading license. No key requested."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["sunnah-com-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "dorar-hadith",
+    "title": "Dorar hadith encyclopedia",
+    "arabicTitle": "الموسوعة الحديثية — الدرر السنية",
+    "institution": "Dorar",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "hadith",
+    "officialWebsite": "https://dorar.net/",
+    "datasetLocation": "https://dorar.net/hadith",
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official portal links hadith and educational encyclopedias and API access. API detail page was inaccessible in this inspection; no storage/redistribution/AI grant established."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["dorar-hadith-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "dorar-education",
+    "title": "Dorar educational encyclopedias",
+    "arabicTitle": "الموسوعات التعليمية — الدرر السنية",
+    "institution": "Dorar",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "education",
+    "officialWebsite": "https://dorar.net/",
+    "datasetLocation": null,
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Candidate institution for reviewed selection on faith, worship, ethics and related topics. Each work needs an exact edition, permission dossier and FALAH scholarly review; no blanket approval inferred."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["dorar-education-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "ksu-ibn-kathir",
+    "title": "Tafsir Ibn Kathir",
+    "arabicTitle": "تفسير ابن كثير",
+    "institution": "King Saud University Quran project",
+    "author": "Ibn Kathir",
+    "publisher": null,
+    "edition": null,
+    "language": ["ar"],
+    "category": "tafsir",
+    "officialWebsite": "https://quran.ksu.edu.sa/",
+    "datasetLocation": null,
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official institutional passage page located. Publisher, modern edition, digital transcription rights and exact dataset distribution remain unverified. Historical authorship does not establish modern edition rights."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["ksu-ibn-kathir-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "ksu-al-tabari",
+    "title": "Tafsir al-Tabari",
+    "arabicTitle": "تفسير الطبري",
+    "institution": "King Saud University Quran project",
+    "author": "Al-Tabari",
+    "publisher": null,
+    "edition": null,
+    "language": ["ar"],
+    "category": "tafsir",
+    "officialWebsite": "https://quran.ksu.edu.sa/",
+    "datasetLocation": null,
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official institutional passage page located. Publisher, modern edition, digital transcription rights and exact dataset distribution remain unverified. Historical authorship does not establish modern edition rights."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["ksu-al-tabari-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "ksu-al-sadi",
+    "title": "Tafsir al-Sa’di",
+    "arabicTitle": "تفسير السعدي",
+    "institution": "King Saud University Quran project",
+    "author": "Al-Sa’di",
+    "publisher": null,
+    "edition": null,
+    "language": ["ar"],
+    "category": "tafsir",
+    "officialWebsite": "https://quran.ksu.edu.sa/",
+    "datasetLocation": null,
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official institutional passage page located. Publisher, modern edition, digital transcription rights and exact dataset distribution remain unverified. Historical authorship does not establish modern edition rights."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["ksu-al-sadi-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  },
+  {
+    "id": "islamhouse-education",
+    "title": "IslamHouse educational materials",
+    "arabicTitle": "مواد إسلام هاوس التعليمية",
+    "institution": "IslamHouse",
+    "author": null,
+    "publisher": null,
+    "edition": null,
+    "language": ["ar", "en"],
+    "category": "education",
+    "officialWebsite": "https://islamhouse.com/en/",
+    "datasetLocation": null,
+    "licenseIdentifier": null,
+    "licenseUrl": null,
+    "attribution": null,
+    "permissions": {
+      "storage": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "redistribution": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "modification": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "normalization": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "retrieval": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "ai": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      },
+      "training": {
+        "status": "UNKNOWN",
+        "evidenceIds": [],
+        "conditions": []
+      }
+    },
+    "dateChecked": "2026-11-26",
+    "datasetVersion": null,
+    "provenance": "Official documentation inspected through browsing; no dataset acquired. Research observation is not an archived byte-for-byte official page or an approval.",
+    "state": "LICENSE_PENDING",
+    "reviews": {},
+    "reviewNotes": [
+      "Official portal provides introductory and multilingual educational materials and an API link. Rights differ by work/author/translation; selected content and storage/redistribution/machine-use grants remain unverified."
+    ],
+    "limitations": [
+      "Exact artifact, checksum, selected edition and required approval decisions remain unresolved.",
+      "No FALAH scholarly review or publication approval."
+    ],
+    "evidenceIds": ["islamhouse-education-research-2026-11-26"],
+    "artifacts": [],
+    "synthetic": false
+  }
+]

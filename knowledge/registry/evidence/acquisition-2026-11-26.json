@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Acquisition observations only; authoritative approvals remain in existing registry and SQLite workflow.",
+  "sources": [
+    {
+      "sourceId": "tanzil-quran",
+      "checkedAt": "2026-11-26",
+      "observationBy": "Codex official-document inspection; not a named human reviewer or scholarly endorsement",
+      "officialEvidence": [
+        "https://tanzil.net/docs/Text_License",
+        "https://tanzil.net/download/",
+        "https://tanzil.net/docs/medina_mushaf",
+        "https://tanzil.net/docs/Quran_Metadata"
+      ],
+      "observation": "Official terms inspected through web research. Text release 1.1, February 2021; Hafs/Medina basis. Direct local fetch denied EACCES. No acquired file, artifact-bound approval, or independently authenticated checksum.",
+      "permissions": {
+        "localStorage": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://tanzil.net/docs/Text_License"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied."
+          ]
+        },
+        "verbatimDisplay": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://tanzil.net/docs/Text_License"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied."
+          ]
+        },
+        "redistribution": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://tanzil.net/docs/Text_License"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied."
+          ]
+        },
+        "searchIndexing": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "retrieval": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "generativeAI": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "externalModelProcessing": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "modelTraining": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        }
+      },
+      "approvals": {
+        "legalPermissions": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "dataProvenance": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "technicalIntegrity": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "scholarlyAuthenticity": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "publicPublication": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "aiRetrievalEligibility": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        }
+      },
+      "acquiredArtifacts": []
+    },
+    {
+      "sourceId": "quranenc-translations",
+      "checkedAt": "2026-11-26",
+      "observationBy": "Codex official-document inspection; not a named human reviewer or scholarly endorsement",
+      "officialEvidence": [
+        "https://quranenc.com/en/pdf",
+        "https://quranenc.com/ar/home/api/",
+        "https://quranenc.com/downloads/pdf/english_rwwad.pdf"
+      ],
+      "observation": "Official Rowwad identity and conditional download/republication terms inspected. english_rwwad key corroborated by the official PDF location. Current API metadata/version/download URLs unavailable; browse page 429, list endpoint inaccessible. No PDF extraction or assumed edition/version.",
+      "permissions": {
+        "localStorage": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://quranenc.com/en/pdf"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied.",
+            "Preserve edition information and footnotes, report corrections, keep current with source editions, and respect presentation conditions."
+          ]
+        },
+        "verbatimDisplay": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://quranenc.com/en/pdf"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied.",
+            "Preserve edition information and footnotes, report corrections, keep current with source editions, and respect presentation conditions."
+          ]
+        },
+        "redistribution": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://quranenc.com/en/pdf"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied.",
+            "Preserve edition information and footnotes, report corrections, keep current with source editions, and respect presentation conditions."
+          ]
+        },
+        "searchIndexing": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "retrieval": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "generativeAI": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "externalModelProcessing": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "modelTraining": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        }
+      },
+      "approvals": {
+        "legalPermissions": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "dataProvenance": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "technicalIntegrity": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "scholarlyAuthenticity": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "publicPublication": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "aiRetrievalEligibility": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        }
+      },
+      "acquiredArtifacts": []
+    },
+    {
+      "sourceId": "hadeethenc-candidate",
+      "checkedAt": "2026-11-26",
+      "observationBy": "Codex official-document inspection; not a named human reviewer or scholarly endorsement",
+      "officialEvidence": [
+        "https://hadeethenc.com/en/home",
+        "https://hadeethenc.com/en/home/developers"
+      ],
+      "observation": "Official homepage offers Arabic/English CSV, Excel and SQLite downloads, and seven conditional republication terms. Candidate observation only; not added as an approved registry source. Exact selected edition, scope over Arabic texts/gradings, and dataset provenance remain unresolved.",
+      "permissions": {
+        "localStorage": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://hadeethenc.com/en/home"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied.",
+            "Preserve edition information and footnotes, report corrections, keep current with source editions, and respect presentation conditions."
+          ]
+        },
+        "verbatimDisplay": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://hadeethenc.com/en/home"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied.",
+            "Preserve edition information and footnotes, report corrections, keep current with source editions, and respect presentation conditions."
+          ]
+        },
+        "redistribution": {
+          "status": "CONDITIONAL",
+          "evidence": ["https://hadeethenc.com/en/home"],
+          "conditions": [
+            "Verbatim content only; retain publisher/source attribution, version and complete supplied notices.",
+            "Review the selected artifact and current source terms before ingestion; no publication approval implied.",
+            "Preserve edition information and footnotes, report corrections, keep current with source editions, and respect presentation conditions."
+          ]
+        },
+        "searchIndexing": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "retrieval": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "generativeAI": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "externalModelProcessing": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        },
+        "modelTraining": {
+          "status": "UNKNOWN",
+          "evidence": [],
+          "conditions": [
+            "No explicit permission established; no use authorized by this observation."
+          ]
+        }
+      },
+      "approvals": {
+        "legalPermissions": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "dataProvenance": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "technicalIntegrity": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "scholarlyAuthenticity": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "publicPublication": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        },
+        "aiRetrievalEligibility": {
+          "status": "PENDING",
+          "reviewerId": null,
+          "artifactSha256": null,
+          "evidenceIds": []
+        }
+      },
+      "acquiredArtifacts": []
+    }
+  ],
+  "actualImportedRecords": 0,
+  "actualAcquiredCorpora": 0
+}

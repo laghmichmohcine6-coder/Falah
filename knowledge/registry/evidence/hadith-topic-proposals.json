@@ -1,0 +1,195 @@
+{
+  "status": "DEVELOPMENT_ONLY_UNREVIEWED_EDITORIAL_NAVIGATION",
+  "sourceCategoriesAcquired": false,
+  "mappings": [
+    {
+      "subject": {
+        "en": "Faith and belief",
+        "ar": "الإيمان والعقيدة"
+      },
+      "proposedFalahTopicId": "faith",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Sincerity",
+        "ar": "الإخلاص"
+      },
+      "proposedFalahTopicId": "character",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Prayer",
+        "ar": "الصلاة"
+      },
+      "proposedFalahTopicId": "salah",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Purification",
+        "ar": "الطهارة"
+      },
+      "proposedFalahTopicId": "purification",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Quran",
+        "ar": "القرآن"
+      },
+      "proposedFalahTopicId": "quran",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Remembrance of Allah",
+        "ar": "ذكر الله"
+      },
+      "proposedFalahTopicId": "remembrance",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Supplication",
+        "ar": "الدعاء"
+      },
+      "proposedFalahTopicId": "supplication",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Repentance",
+        "ar": "التوبة"
+      },
+      "proposedFalahTopicId": "repentance",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Patience",
+        "ar": "الصبر"
+      },
+      "proposedFalahTopicId": "patience",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Gratitude",
+        "ar": "الشكر"
+      },
+      "proposedFalahTopicId": "gratitude",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Mercy",
+        "ar": "الرحمة"
+      },
+      "proposedFalahTopicId": "mercy",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Good character",
+        "ar": "حسن الخلق"
+      },
+      "proposedFalahTopicId": "character",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Parents and family",
+        "ar": "الوالدان والأسرة"
+      },
+      "proposedFalahTopicId": "family",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Charity",
+        "ar": "الصدقة"
+      },
+      "proposedFalahTopicId": "helping-others",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Lawful livelihood",
+        "ar": "الكسب الحلال"
+      },
+      "proposedFalahTopicId": "lawful-livelihood",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Honesty",
+        "ar": "الصدق"
+      },
+      "proposedFalahTopicId": "character",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Knowledge",
+        "ar": "العلم"
+      },
+      "proposedFalahTopicId": "seeking-knowledge",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Helping others",
+        "ar": "مساعدة الآخرين"
+      },
+      "proposedFalahTopicId": "helping-others",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Hope",
+        "ar": "الرجاء والأمل"
+      },
+      "proposedFalahTopicId": "hope",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Brotherhood",
+        "ar": "الأخوة"
+      },
+      "proposedFalahTopicId": "character",
+      "sourceCategoryId": null,
+      "reviewer": null
+    },
+    {
+      "subject": {
+        "en": "Daily life",
+        "ar": "الحياة اليومية"
+      },
+      "proposedFalahTopicId": "personal-development",
+      "sourceCategoryId": null,
+      "reviewer": null
+    }
+  ]
+}

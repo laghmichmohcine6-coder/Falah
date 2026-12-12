@@ -1,0 +1,33 @@
+{
+  "revision": "phase-02.3-local-v1",
+  "levels": [
+    "LOCAL_DEVELOPMENT",
+    "VERIFIED_KNOWLEDGE",
+    "PUBLIC_KNOWLEDGE",
+    "AI_KNOWLEDGE"
+  ],
+  "newRecordStateMachine": false,
+  "founderProfessionalQualificationsClaimed": false,
+  "founderDecisionRecorded": false,
+  "sources": [
+    {
+      "id": "tanzil-quran",
+      "localCopyPermission": "CONDITIONAL_VERBATIM_COPY_OBSERVED",
+      "founderDecision": "PENDING",
+      "evidence": [
+        "https://tanzil.net/docs/Text_License",
+        "https://tanzil.net/docs/Quran_Metadata"
+      ],
+      "publicEligible": false,
+      "aiEligible": false
+    },
+    {
+      "id": "quranenc-translations",
+      "localImport": "BLOCKED",
+      "reason": "Required publisher attribution/private-processing scope unresolved; translator/distributor are not assumed publisher",
+      "inquiry": "docs/QURANENC_ATTRIBUTION_INQUIRY.md",
+      "inquirySent": false
+    }
+  ],
+  "previousReviewHistoryRewritten": false
+}

@@ -96,11 +96,6 @@ test(
           [...new Set(mapped.report.alignment.issues.map((i) => i.providerId))],
           ['5457', '65065'],
         );
-  await t.test('lossless envelope size is reported without weakening the existing import limit',()=>{
-    assert.equal(mapped.report.envelopeByteLength,65464933);
-    assert.equal(mapped.report.ingestionEnvelopeByteLimit,32*1024*1024);
-    assert.equal(mapped.report.ingestionEnvelopeWithinByteLimit,false);
-  });
         for (const id of ['5457', '65065']) {
           const r = mapped.dataset.records.find(
             (r) => r.id === `hadeethenc-en-${id}`,
@@ -112,6 +107,11 @@ test(
         }
       },
     );
+    await t.test('lossless envelope size is reported without weakening the existing import limit', () => {
+      assert.equal(mapped.report.envelopeByteLength, 65464933);
+      assert.equal(mapped.report.ingestionEnvelopeByteLimit, 32 * 1024 * 1024);
+      assert.equal(mapped.report.ingestionEnvelopeWithinByteLimit, false);
+    });
     await t.test(
       'every source field narration translation explanation grade and ordered benefit remains exact',
       () => {
